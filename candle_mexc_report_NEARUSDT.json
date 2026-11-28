@@ -1,13 +1,28 @@
 {
-  "balance": 9.255865200000162,
-  "equity": 9.255865200000162,
+  "balance": 9.245865200000162,
+  "equity": 9.153524278530009,
   "closed_trades": 61,
   "wins": 50,
   "losses": 11,
   "win_rate_pct": 81.9672131147541,
   "net_realized_pnl": -0.7441347999998495,
   "profit_factor": 0.8758520518293108,
-  "open_position": null,
+  "open_position": {
+    "symbol": "NEARUSDT",
+    "side": "SHORT",
+    "entry": 2.970514,
+    "stop": 3.00021914,
+    "target": 2.961602458,
+    "quantity": 16.832103804257443,
+    "margin": 1.0,
+    "entry_fee": 0.01,
+    "entry_time": 1795875900000,
+    "fee_rate": 0.0002,
+    "slippage_rate": 0.0005,
+    "leverage": 50.0,
+    "strategy_version": 1,
+    "analysis": "5 consecutive green 1m candles"
+  },
   "warnings": [],
   "paper_only": true,
   "source": "mexc",
@@ -20,5 +35,5 @@
   "start_balance": 10.0,
   "fee_per_side": 0.0002,
   "slippage_per_side": 0.0005,
-  "last_close": 2.972
+  "last_close": 2.976
 }
