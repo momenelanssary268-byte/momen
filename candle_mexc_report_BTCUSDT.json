@@ -1,13 +1,28 @@
 {
-  "balance": 4.96956985000012,
-  "equity": 4.96956985000012,
+  "balance": 4.96456985000012,
+  "equity": 4.948417550349168,
   "closed_trades": 58,
   "wins": 40,
   "losses": 18,
   "win_rate_pct": 68.96551724137932,
   "net_realized_pnl": -5.030430149999858,
   "profit_factor": 0.47766210794152336,
-  "open_position": null,
+  "open_position": {
+    "symbol": "BTCUSDT",
+    "side": "LONG",
+    "entry": 59987.27865,
+    "stop": 59387.405863500004,
+    "target": 60167.24048595,
+    "quantity": 0.000833510056219228,
+    "margin": 1.0,
+    "entry_fee": 0.005,
+    "entry_time": 1795968000000,
+    "fee_rate": 0.0001,
+    "slippage_rate": 0.0005,
+    "leverage": 50.0,
+    "strategy_version": 1,
+    "analysis": "5 consecutive red 1m candles"
+  },
   "warnings": [],
   "paper_only": true,
   "source": "mexc",
@@ -20,5 +35,5 @@
   "start_balance": 10.0,
   "fee_per_side": 0.0001,
   "slippage_per_side": 0.0005,
-  "last_close": 60012.9
+  "last_close": 59967.9
 }
