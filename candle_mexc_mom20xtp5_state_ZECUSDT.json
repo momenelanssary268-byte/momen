@@ -1,21 +1,21 @@
 {
-  "balance": 0.014310390381572415,
+  "balance": 0.013244634808585579,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "SHORT",
-    "entry": 750.54454,
-    "stop": 754.2972627,
-    "target": 748.66817865,
-    "quantity": 0.0003813335416862114,
-    "margin": 0.014310390381572415,
+    "side": "LONG",
+    "entry": 756.45804,
+    "stop": 752.6757498,
+    "target": 758.3491851,
+    "quantity": 0.00035017500266334875,
+    "margin": 0.013244634808585579,
     "entry_fee": 0.0,
-    "entry_time": 1795980180000,
+    "entry_time": 1795980600000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price -0.946% over the last 5m"
+    "analysis": "price +0.711% over the last 5m"
   },
   "history": [
     {
@@ -4267,7 +4267,41 @@
       "entry_time": 1795979820000,
       "exit_time": 1795980120000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 750.54454,
+      "exit": 754.67441133135,
+      "quantity": 0.0003813335416862114,
+      "margin": 0.014310390381572415,
+      "leverage": 20.0,
+      "gross_pnl": -0.001574858461492062,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.001574858461492062,
+      "reason": "STOP LOSS",
+      "entry_time": 1795980180000,
+      "exit_time": 1795980480000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 754.527075,
+      "exit": 756.0351859911563,
+      "quantity": 0.0003375765387896877,
+      "margin": 0.012735531920080354,
+      "leverage": 20.0,
+      "gross_pnl": 0.0005091028885052244,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.0005091028885052244,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1795980540000,
+      "exit_time": 1795980540000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1795980300000
+  "processed_until": 1795980600000
 }

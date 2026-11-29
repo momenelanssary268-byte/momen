@@ -1,21 +1,21 @@
 {
-  "balance": 0.14416746069942016,
+  "balance": 0.141897274257348,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "LONG",
-    "entry": 750.8152200000001,
-    "stop": 749.3135895600001,
-    "target": 753.0676656600001,
-    "quantity": 0.009600728438844124,
-    "margin": 0.14416746069942016,
+    "side": "SHORT",
+    "entry": 755.7019600000001,
+    "stop": 757.2133639200001,
+    "target": 753.4348541200001,
+    "quantity": 0.009388441592592136,
+    "margin": 0.141897274257348,
     "entry_fee": 0.0,
-    "entry_time": 1795980240000,
+    "entry_time": 1795980600000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 50.0,
     "strategy_version": 1,
-    "analysis": "5 consecutive red 1m candles"
+    "analysis": "5 consecutive green 1m candles"
   },
   "history": [
     {
@@ -3961,7 +3961,41 @@
       "entry_time": 1795980180000,
       "exit_time": 1795980180000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 750.8152200000001,
+      "exit": 752.6911318271701,
+      "quantity": 0.009600728438844124,
+      "margin": 0.14416746069942016,
+      "leverage": 50.0,
+      "gross_pnl": 0.018010120027875613,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.018010120027875613,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1795980240000,
+      "exit_time": 1795980420000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 753.772925,
+      "exit": 755.6581110854249,
+      "quantity": 0.010757721281067225,
+      "margin": 0.16217758072729577,
+      "leverage": 50.0,
+      "gross_pnl": -0.02028030646994778,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.02028030646994778,
+      "reason": "STOP LOSS",
+      "entry_time": 1795980540000,
+      "exit_time": 1795980540000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1795980300000
+  "processed_until": 1795980600000
 }
