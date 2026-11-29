@@ -70,6 +70,11 @@ jobs:
           echo "--symbol ZECUSDT $M --strategy momentum --mom-window 5 --mom-threshold 0.1 --leverage 20 --tp-roi 20 --sl-roi 20 --start-balance 20 --margin 10 --state candle_mexc_mom20x_state_ZECUSDT.json --report candle_mexc_mom20x_report_ZECUSDT.json" >> $LIST
           echo "--symbol ZECUSDT $M --strategy momentum --mom-window 5 --mom-threshold 0.1 --leverage 30 --tp-roi 20 --sl-roi 20 --start-balance 20 --margin 10 --state candle_mexc_mom30x_state_ZECUSDT.json --report candle_mexc_mom30x_report_ZECUSDT.json" >> $LIST
           echo "--symbol ZECUSDT $M --strategy momentum --mom-window 5 --mom-threshold 0.1 --leverage 20 --tp-roi 5 --sl-roi 10 --start-balance 20 --margin 10 --state candle_mexc_mom20xtp5_state_ZECUSDT.json --report candle_mexc_mom20xtp5_report_ZECUSDT.json" >> $LIST
+          echo "--symbol ZECUSDT $M --strategy reversal --fresh-from-now --leverage 50 --tp-roi 10 --sl-roi 10 --start-balance 20 --margin 10 --state candle_mexc_rev50x_sl10_state_ZECUSDT.json --report candle_mexc_rev50x_sl10_report_ZECUSDT.json" >> $LIST
+          echo "--symbol ZECUSDT $M --strategy reversal --fresh-from-now --leverage 50 --tp-roi 10 --sl-roi 20 --start-balance 20 --margin 10 --state candle_mexc_rev50x_sl20_state_ZECUSDT.json --report candle_mexc_rev50x_sl20_report_ZECUSDT.json" >> $LIST
+          echo "--symbol ZECUSDT $M --strategy reversal --fresh-from-now --leverage 50 --tp-roi 10 --sl-roi 30 --start-balance 20 --margin 10 --state candle_mexc_rev50x_sl30_state_ZECUSDT.json --report candle_mexc_rev50x_sl30_report_ZECUSDT.json" >> $LIST
+          echo "--symbol ZECUSDT $M --strategy reversal --fresh-from-now --leverage 50 --tp-roi 10 --sl-roi 50 --start-balance 20 --margin 10 --state candle_mexc_rev50x_sl50_state_ZECUSDT.json --report candle_mexc_rev50x_sl50_report_ZECUSDT.json" >> $LIST
+          echo "--symbol ZECUSDT $M --strategy reversal --fresh-from-now --leverage 50 --tp-roi 10 --sl-roi 100 --start-balance 20 --margin 10 --state candle_mexc_rev50x_liq100_state_ZECUSDT.json --report candle_mexc_rev50x_liq100_report_ZECUSDT.json" >> $LIST
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           save() {
