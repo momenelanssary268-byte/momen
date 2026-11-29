@@ -1,22 +1,7 @@
 {
-  "balance": 1.3158598750005304,
+  "balance": 1.0306798500005312,
   "symbol": "PEPEUSDT",
-  "position": {
-    "symbol": "PEPEUSDT",
-    "side": "SHORT",
-    "entry": 3.52273775e-06,
-    "stop": 3.54035143875e-06,
-    "target": 3.5121695367500003e-06,
-    "quantity": 14193506.172862286,
-    "margin": 1.0,
-    "entry_fee": 0.01,
-    "entry_time": 1795976040000,
-    "fee_rate": 0.0002,
-    "slippage_rate": 0.0005,
-    "leverage": 50.0,
-    "strategy_version": 1,
-    "analysis": "5 consecutive green 1m candles"
-  },
+  "position": null,
   "history": [
     {
       "symbol": "PEPEUSDT",
@@ -2822,7 +2807,24 @@
       "entry_time": 1795974720000,
       "exit_time": 1795975440000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "side": "SHORT",
+      "entry": 3.52273775e-06,
+      "exit": 3.542121614469375e-06,
+      "quantity": 14193506.172862286,
+      "margin": 1.0,
+      "leverage": 50.0,
+      "gross_pnl": -0.2751249999999991,
+      "entry_fee": 0.01,
+      "exit_fee": 0.010055025,
+      "net_pnl": -0.2951800249999991,
+      "reason": "STOP LOSS",
+      "entry_time": 1795976040000,
+      "exit_time": 1795976160000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1795976100000
+  "processed_until": 1795976400000
 }

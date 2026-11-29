@@ -1,22 +1,7 @@
 {
-  "balance": 6.055290585000189,
+  "balance": 5.479860480000195,
   "symbol": "SUIUSDT",
-  "position": {
-    "symbol": "SUIUSDT",
-    "side": "SHORT",
-    "entry": 0.66336815,
-    "stop": 0.6666849907500001,
-    "target": 0.66137804555,
-    "quantity": 75.37292829027139,
-    "margin": 1.0,
-    "entry_fee": 0.03,
-    "entry_time": 1795974780000,
-    "fee_rate": 0.0006,
-    "slippage_rate": 0.0005,
-    "leverage": 50.0,
-    "strategy_version": 1,
-    "analysis": "5 consecutive green 1m candles"
-  },
+  "position": null,
   "history": [
     {
       "symbol": "SUIUSDT",
@@ -1190,7 +1175,58 @@
       "entry_time": 1795967220000,
       "exit_time": 1795972260000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "SUIUSDT",
+      "side": "SHORT",
+      "entry": 0.66336815,
+      "exit": 0.6670183332453751,
+      "quantity": 75.37292829027139,
+      "margin": 1.0,
+      "leverage": 50.0,
+      "gross_pnl": -0.275125000000002,
+      "entry_fee": 0.03,
+      "exit_fee": 0.030165075,
+      "net_pnl": -0.33529007500000196,
+      "reason": "STOP LOSS",
+      "entry_time": 1795974780000,
+      "exit_time": 1795976100000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "SUIUSDT",
+      "side": "SHORT",
+      "entry": 0.66616675,
+      "exit": 0.669832332541875,
+      "quantity": 75.05628283008721,
+      "margin": 1.0,
+      "leverage": 50.0,
+      "gross_pnl": -0.27512499999999923,
+      "entry_fee": 0.03,
+      "exit_fee": 0.030165075,
+      "net_pnl": -0.3352900749999992,
+      "reason": "STOP LOSS",
+      "entry_time": 1795976160000,
+      "exit_time": 1795976160000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "SUIUSDT",
+      "side": "SHORT",
+      "entry": 0.66916525,
+      "exit": 0.6674913331271249,
+      "quantity": 74.71995893391056,
+      "margin": 1.0,
+      "leverage": 50.0,
+      "gross_pnl": 0.12507500000000768,
+      "entry_fee": 0.03,
+      "exit_fee": 0.029924954999999993,
+      "net_pnl": 0.06515004500000769,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1795976220000,
+      "exit_time": 1795976280000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1795976040000
+  "processed_until": 1795976340000
 }
