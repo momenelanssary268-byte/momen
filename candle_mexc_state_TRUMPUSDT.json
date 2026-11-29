@@ -1,22 +1,7 @@
 {
-  "balance": 10.050325000000036,
+  "balance": 9.52557500000004,
   "symbol": "TRUMPUSDT",
-  "position": {
-    "symbol": "TRUMPUSDT",
-    "side": "LONG",
-    "entry": 0.7363679999999999,
-    "stop": 0.7290043199999999,
-    "target": 0.7385771039999999,
-    "quantity": 67.90083219259937,
-    "margin": 1.0,
-    "entry_fee": 0.0,
-    "entry_time": 1795965960000,
-    "fee_rate": 0.0,
-    "slippage_rate": 0.0005,
-    "leverage": 50.0,
-    "strategy_version": 1,
-    "analysis": "5 consecutive red 1m candles"
-  },
+  "position": null,
   "history": [
     {
       "symbol": "TRUMPUSDT",
@@ -289,7 +274,24 @@
       "entry_time": 1795958760000,
       "exit_time": 1795958880000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "side": "LONG",
+      "entry": 0.7363679999999999,
+      "exit": 0.72863981784,
+      "quantity": 67.90083219259937,
+      "margin": 1.0,
+      "leverage": 50.0,
+      "gross_pnl": -0.5247499999999954,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.5247499999999954,
+      "reason": "STOP LOSS",
+      "entry_time": 1795965960000,
+      "exit_time": 1795968360000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1795968060000
+  "processed_until": 1795968360000
 }
