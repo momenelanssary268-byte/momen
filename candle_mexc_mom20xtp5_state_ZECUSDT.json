@@ -1,21 +1,21 @@
 {
-  "balance": 0.03614774408289453,
+  "balance": 0.03346103593831006,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "LONG",
-    "entry": 748.5340799999999,
-    "stop": 744.7914096,
-    "target": 750.4054151999999,
-    "quantity": 0.000965827610224361,
-    "margin": 0.03614774408289453,
+    "side": "SHORT",
+    "entry": 741.638995,
+    "stop": 745.347189975,
+    "target": 739.7848975125,
+    "quantity": 0.0009023537371658852,
+    "margin": 0.03346103593831006,
     "entry_fee": 0.0,
-    "entry_time": 1795971960000,
+    "entry_time": 1795972800000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price +0.370% over the last 5m"
+    "analysis": "price -0.544% over the last 5m"
   },
   "history": [
     {
@@ -3791,7 +3791,41 @@
       "entry_time": 1795971660000,
       "exit_time": 1795971900000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 748.5340799999999,
+      "exit": 744.4190138952,
+      "quantity": 0.000965827610224361,
+      "margin": 0.03614774408289453,
+      "leverage": 20.0,
+      "gross_pnl": -0.003974444461914152,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.003974444461914152,
+      "reason": "STOP LOSS",
+      "entry_time": 1795971960000,
+      "exit_time": 1795972500000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 744.6275,
+      "exit": 743.1373142156251,
+      "quantity": 0.0008641448139097836,
+      "margin": 0.032173299620980374,
+      "leverage": 20.0,
+      "gross_pnl": 0.0012877363173296908,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.0012877363173296908,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1795972560000,
+      "exit_time": 1795972740000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1795972260000
+  "processed_until": 1795972800000
 }
