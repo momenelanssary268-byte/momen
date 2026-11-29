@@ -1,21 +1,21 @@
 {
-  "balance": 3.0001558106196295,
+  "balance": 1.7926799472487362,
   "symbol": "NEARUSDT",
   "position": {
     "symbol": "NEARUSDT",
-    "side": "LONG",
-    "entry": 2.9944965,
-    "stop": 2.97453319,
-    "target": 3.01445981,
-    "quantity": 30.23812587229129,
-    "margin": 3.018265403037857,
-    "entry_fee": 0.01810959241822714,
-    "entry_time": 1795958760000,
+    "side": "SHORT",
+    "entry": 2.982508,
+    "stop": 3.002391386666667,
+    "target": 2.9626246133333334,
+    "quantity": 18.1407823848238,
+    "margin": 1.8035009529665356,
+    "entry_fee": 0.010821005717799214,
+    "entry_time": 1795959060000,
     "fee_rate": 0.0002,
     "slippage_rate": 0.0005,
     "leverage": 30.0,
     "strategy_version": 1,
-    "analysis": "price +2.255% over the last 5m"
+    "analysis": "price -0.301% over the last 5m"
   },
   "history": [
     {
@@ -748,7 +748,41 @@
       "entry_time": 1795958640000,
       "exit_time": 1795958700000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 2.9944965,
+      "exit": 2.973045923405,
+      "quantity": 30.23812587229129,
+      "margin": 3.018265403037857,
+      "leverage": 30.0,
+      "gross_pnl": -0.6486252351128335,
+      "entry_fee": 0.01810959241822714,
+      "exit_fee": 0.017979867371204574,
+      "net_pnl": -0.6847146949022653,
+      "reason": "STOP LOSS",
+      "entry_time": 1795958760000,
+      "exit_time": 1795958880000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SHORT",
+      "entry": 2.9765110000000004,
+      "exit": 2.9978525838700003,
+      "quantity": 23.51965816490103,
+      "margin": 2.3335507081355913,
+      "leverage": 30.0,
+      "gross_pnl": -0.5019467573199646,
+      "entry_fee": 0.014001304248813549,
+      "exit_fee": 0.014101693600277543,
+      "net_pnl": -0.5300497551690557,
+      "reason": "STOP LOSS",
+      "entry_time": 1795959000000,
+      "exit_time": 1795959000000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1795958760000
+  "processed_until": 1795959060000
 }
