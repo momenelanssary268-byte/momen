@@ -210,6 +210,24 @@ def detect_signal(frame, idx):
     return None
 
 
+def detect_signal_reversal(frame, idx):
+    """4 same-direction completed bars, then 1 reversal bar, just before bar idx.
+
+    4 green bars then 1 red bar -> "SHORT" (trade the reversal bar's direction).
+    4 red bars then 1 green bar -> "LONG". A doji breaks the pattern.
+    Uses only bars strictly before idx: no look-ahead.
+    """
+    if idx < PATTERN:
+        return None
+    w = frame.iloc[idx - PATTERN:idx]
+    run, last = w.iloc[:4], w.iloc[4]
+    if (run["close"] > run["open"]).all() and last["close"] < last["open"]:
+        return "SHORT"
+    if (run["close"] < run["open"]).all() and last["close"] > last["open"]:
+        return "LONG"
+    return None
+
+
 def detect_signal_momentum(frame, idx, window, threshold_pct):
     """Momentum in the completed bars ending just before bar idx.
 
@@ -350,6 +368,10 @@ def run_cycle(state, frame, symbol, leverage, margin_dollars, tp_roi=TP_ROI, sl_
             if strategy == "momentum":
                 side, analysis = detect_signal_momentum(frame, idx, mom_window,
                                                         mom_threshold_pct)
+            elif strategy == "reversal":
+                side = detect_signal_reversal(frame, idx)
+                analysis = ("4 green 1m candles then 1 red reversal candle" if side == "SHORT"
+                            else "4 red 1m candles then 1 green reversal candle")
             else:
                 side, analysis = detect_signal(frame, idx), None
             if side:
@@ -377,8 +399,11 @@ def main():
                         help="stop-loss ROI percent (default 50)")
     parser.add_argument("--source", choices=["bitget", "mexc"], default="bitget",
                         help="price data source (default bitget)")
-    parser.add_argument("--strategy", choices=["candles", "momentum"], default="candles",
+    parser.add_argument("--strategy", choices=["candles", "momentum", "reversal"], default="candles",
                         help="entry rule (default candles)")
+    parser.add_argument("--fresh-from-now", action="store_true",
+                        help="if the state file does not exist, start from the newest closed bar "
+                             "instead of replaying fetched history")
     parser.add_argument("--mom-window", type=int, default=MOM_WINDOW,
                         help="momentum lookback in minutes (default 5)")
     parser.add_argument("--mom-threshold", type=float, default=MOM_THRESHOLD_PCT,
@@ -400,6 +425,7 @@ def main():
         parser.error("--mom-window must be in [1, 60]")
     if not 0 < args.mom_threshold <= 10:
         parser.error("--mom-threshold must be in (0, 10]")
+    fresh_file = not Path(args.state).exists()
     state = load_state(args.state, args.symbol, args.start_balance)
     if args.source == "mexc":
         frame = get_candles_mexc(args.symbol)
@@ -409,6 +435,8 @@ def main():
         fee = FEE
     if frame.empty:
         raise RuntimeError("No valid market data; state left untouched")
+    if args.fresh_from_now and fresh_file:
+        state["processed_until"] = int(frame.iloc[-1]["time"])
     updated, report, last_close = run_cycle(state, frame, args.symbol,
                                             args.leverage, args.margin,
                                             tp_roi=args.tp_roi / 100, sl_roi=args.sl_roi / 100,
@@ -420,8 +448,10 @@ def main():
         "source": args.source,
         "symbol": args.symbol,
         "strategy": (f"momentum {args.mom_threshold}% over {args.mom_window}m, ride the move"
-                     if args.strategy == "momentum"
-                     else f"{PATTERN} consecutive 1m candles, fade the run"),
+                     if args.strategy == "momentum" else
+                     "4 same-direction 1m candles then 1 reversal candle, trade the reversal"
+                     if args.strategy == "reversal" else
+                     f"{PATTERN} consecutive 1m candles, fade the run"),
         "take_profit_roi_pct": args.tp_roi,
         "stop_loss_roi_pct": args.sl_roi,
         "leverage": args.leverage,
