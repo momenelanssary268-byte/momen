@@ -1,21 +1,21 @@
 {
-  "balance": 0.006162633773522573,
+  "balance": 0.004881422196600664,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "SHORT",
-    "entry": 751.1242500000001,
-    "stop": 754.8798712500001,
-    "target": 749.246439375,
-    "quantity": 0.00016409092832570836,
-    "margin": 0.006162633773522573,
+    "side": "LONG",
+    "entry": 753.366495,
+    "stop": 749.599662525,
+    "target": 755.2499112375,
+    "quantity": 0.00012958957503414494,
+    "margin": 0.004881422196600664,
     "entry_fee": 0.0,
-    "entry_time": 1795998180000,
+    "entry_time": 1795998540000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price -0.322% over the last 5m"
+    "analysis": "price +0.157% over the last 5m"
   },
   "history": [
     {
@@ -5117,7 +5117,41 @@
       "entry_time": 1795997880000,
       "exit_time": 1795998120000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 751.1242500000001,
+      "exit": 755.257311185625,
+      "quantity": 0.00016409092832570836,
+      "margin": 0.006162633773522573,
+      "leverage": 20.0,
+      "gross_pnl": -0.0006781978467761444,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.0006781978467761444,
+      "reason": "STOP LOSS",
+      "entry_time": 1795998180000,
+      "exit_time": 1795998420000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 756.99831,
+      "exit": 752.836711790775,
+      "quantity": 0.00014489955537011514,
+      "margin": 0.005484435926746429,
+      "leverage": 20.0,
+      "gross_pnl": -0.0006030137301457645,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.0006030137301457645,
+      "reason": "STOP LOSS",
+      "entry_time": 1795998480000,
+      "exit_time": 1795998480000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1795998300000
+  "processed_until": 1795998600000
 }
