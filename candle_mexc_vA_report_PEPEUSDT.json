@@ -1,13 +1,28 @@
 {
-  "balance": 1.0665562897190468,
-  "equity": 1.0665562897190468,
+  "balance": 1.0565562897190468,
+  "equity": 0.8872631761127903,
   "closed_trades": 184,
   "wins": 114,
   "losses": 70,
   "win_rate_pct": 61.95652173913044,
   "net_realized_pnl": -8.933443710280974,
   "profit_factor": 0.5673139398990028,
-  "open_position": null,
+  "open_position": {
+    "symbol": "PEPEUSDT",
+    "side": "LONG",
+    "entry": 3.5341661999999998e-06,
+    "stop": 3.5164953689999997e-06,
+    "target": 3.5447686985999997e-06,
+    "quantity": 14147608.56464532,
+    "margin": 1.0,
+    "entry_fee": 0.01,
+    "entry_time": 1796025360000,
+    "fee_rate": 0.0002,
+    "slippage_rate": 0.0005,
+    "leverage": 50.0,
+    "strategy_version": 1,
+    "analysis": "5 consecutive red 1m candles"
+  },
   "warnings": [],
   "paper_only": true,
   "source": "mexc",
@@ -20,5 +35,5 @@
   "start_balance": 10.0,
   "fee_per_side": 0.0002,
   "slippage_per_side": 0.0005,
-  "last_close": 3.5324e-06
+  "last_close": 3.5222e-06
 }
