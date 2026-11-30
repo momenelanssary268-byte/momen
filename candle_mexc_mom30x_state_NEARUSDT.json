@@ -1,21 +1,21 @@
 {
-  "balance": 0.07045031352973956,
+  "balance": 0.0434132437503609,
   "symbol": "NEARUSDT",
   "position": {
     "symbol": "NEARUSDT",
-    "side": "SHORT",
-    "entry": 2.9565210000000004,
-    "stop": 2.9762311400000003,
-    "target": 2.9368108600000005,
-    "quantity": 0.7148636542382707,
-    "margin": 0.07045031352973956,
+    "side": "LONG",
+    "entry": 2.967483,
+    "stop": 2.94769978,
+    "target": 2.98726622,
+    "quantity": 0.4388895614602769,
+    "margin": 0.0434132437503609,
     "entry_fee": 0.0,
-    "entry_time": 1796056200000,
+    "entry_time": 1796056800000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 30.0,
     "strategy_version": 1,
-    "analysis": "price -0.772% over the last 5m"
+    "analysis": "price +0.135% over the last 5m"
   },
   "history": [
     {
@@ -1836,7 +1836,41 @@
       "entry_time": 1796055540000,
       "exit_time": 1796056140000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SHORT",
+      "entry": 2.9565210000000004,
+      "exit": 2.9777192555700003,
+      "quantity": 0.7148636542382707,
+      "margin": 0.07045031352973956,
+      "leverage": 30.0,
+      "gross_pnl": -0.01515386244024689,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.01515386244024689,
+      "reason": "STOP LOSS",
+      "entry_time": 1796056200000,
+      "exit_time": 1796056620000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 2.985492,
+      "exit": 2.96410592564,
+      "quantity": 0.5556516422367838,
+      "margin": 0.05529645108949267,
+      "leverage": 30.0,
+      "gross_pnl": -0.011883207339131762,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.011883207339131762,
+      "reason": "STOP LOSS",
+      "entry_time": 1796056680000,
+      "exit_time": 1796056740000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796056560000
+  "processed_until": 1796056860000
 }
