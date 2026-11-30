@@ -1,21 +1,21 @@
 {
-  "balance": 0.026275134245946276,
+  "balance": 0.024442837496553963,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "LONG",
-    "entry": 757.51857,
-    "stop": 752.4684461999999,
-    "target": 762.5686938,
-    "quantity": 0.0010405738665632822,
-    "margin": 0.026275134245946276,
+    "side": "SHORT",
+    "entry": 757.0213,
+    "stop": 762.0681086666667,
+    "target": 751.9744913333333,
+    "quantity": 0.0009686453008609122,
+    "margin": 0.024442837496553963,
     "entry_fee": 0.0,
-    "entry_time": 1795999080000,
+    "entry_time": 1795999800000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 30.0,
     "strategy_version": 1,
-    "analysis": "price +0.268% over the last 5m"
+    "analysis": "price -0.190% over the last 5m"
   },
   "history": [
     {
@@ -2584,7 +2584,41 @@
       "entry_time": 1795998660000,
       "exit_time": 1795999020000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 757.51857,
+      "exit": 762.1874094531,
+      "quantity": 0.0010405738665632822,
+      "margin": 0.026275134245946276,
+      "leverage": 30.0,
+      "gross_pnl": 0.004858272322075547,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.004858272322075547,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1795999080000,
+      "exit_time": 1795999620000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 761.3805,
+      "exit": 755.926477685,
+      "quantity": 0.001226721983345587,
+      "margin": 0.031133406568021823,
+      "leverage": 30.0,
+      "gross_pnl": -0.006690569071467859,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.006690569071467859,
+      "reason": "STOP LOSS",
+      "entry_time": 1795999680000,
+      "exit_time": 1795999740000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1795999500000
+  "processed_until": 1795999800000
 }
