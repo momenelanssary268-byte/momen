@@ -1,21 +1,21 @@
 {
-  "balance": 0.003312471834903786,
+  "balance": 0.0030657779834938055,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
     "side": "LONG",
-    "entry": 763.451535,
-    "stop": 759.6342773250001,
-    "target": 765.3601638375001,
-    "quantity": 8.677621782249178e-05,
-    "margin": 0.003312471834903786,
+    "entry": 766.42302,
+    "stop": 762.5909048999999,
+    "target": 768.33907755,
+    "quantity": 8.00022416731117e-05,
+    "margin": 0.0030657779834938055,
     "entry_fee": 0.0,
-    "entry_time": 1796000100000,
+    "entry_time": 1796000340000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price +0.749% over the last 5m"
+    "analysis": "price +0.216% over the last 5m"
   },
   "history": [
     {
@@ -5253,7 +5253,41 @@
       "entry_time": 1795999980000,
       "exit_time": 1796000040000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 763.451535,
+      "exit": 764.9774837555814,
+      "quantity": 8.677621782249178e-05,
+      "margin": 0.003312471834903786,
+      "leverage": 20.0,
+      "gross_pnl": 0.00013241606160028659,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.00013241606160028659,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796000100000,
+      "exit_time": 1796000220000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 764.3176500000001,
+      "exit": 768.523307869125,
+      "quantity": 9.014283253838432e-05,
+      "margin": 0.0034448878965040726,
+      "leverage": 20.0,
+      "gross_pnl": -0.0003791099130102672,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.0003791099130102672,
+      "reason": "STOP LOSS",
+      "entry_time": 1796000280000,
+      "exit_time": 1796000280000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796000100000
+  "processed_until": 1796000400000
 }
