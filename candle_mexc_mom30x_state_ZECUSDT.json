@@ -1,21 +1,21 @@
 {
-  "balance": 0.04276928814238975,
+  "balance": 0.03978677140608737,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "LONG",
-    "entry": 765.86274,
-    "stop": 760.7569884000001,
-    "target": 770.9684916,
-    "quantity": 0.0016753375993610712,
-    "margin": 0.04276928814238975,
+    "side": "SHORT",
+    "entry": 763.6879650000001,
+    "stop": 768.7792181000001,
+    "target": 758.5967119000001,
+    "quantity": 0.0015629461205174564,
+    "margin": 0.03978677140608737,
     "entry_fee": 0.0,
-    "entry_time": 1796003400000,
+    "entry_time": 1796003940000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 30.0,
     "strategy_version": 1,
-    "analysis": "price +0.550% over the last 5m"
+    "analysis": "price -0.570% over the last 5m"
   },
   "history": [
     {
@@ -2839,7 +2839,41 @@
       "entry_time": 1796002980000,
       "exit_time": 1796003340000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 765.86274,
+      "exit": 770.5830073542,
+      "quantity": 0.0016753375993610712,
+      "margin": 0.04276928814238975,
+      "leverage": 30.0,
+      "gross_pnl": 0.007908041377527894,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.007908041377527894,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796003400000,
+      "exit_time": 1796003760000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 770.7251699999999,
+      "exit": 765.2042086989,
+      "quantity": 0.0019725836715538034,
+      "margin": 0.050677329519917644,
+      "leverage": 30.0,
+      "gross_pnl": -0.010890558113830277,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.010890558113830277,
+      "reason": "STOP LOSS",
+      "entry_time": 1796003820000,
+      "exit_time": 1796003880000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796003700000
+  "processed_until": 1796004000000
 }
