@@ -1,21 +1,21 @@
 {
-  "balance": 0.012896541410993355,
+  "balance": 0.011996169243419449,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
     "side": "SHORT",
-    "entry": 778.79041,
-    "stop": 783.9823460666667,
-    "target": 773.5984739333333,
-    "quantity": 0.000496791225677523,
-    "margin": 0.012896541410993355,
+    "entry": 777.4810650000001,
+    "stop": 782.6642721000001,
+    "target": 772.2978579,
+    "quantity": 0.0004628859704803016,
+    "margin": 0.011996169243419449,
     "entry_fee": 0.0,
-    "entry_time": 1796056260000,
+    "entry_time": 1796056560000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 30.0,
     "strategy_version": 1,
-    "analysis": "price -1.316% over the last 5m"
+    "analysis": "price -0.168% over the last 5m"
   },
   "history": [
     {
@@ -4080,7 +4080,41 @@
       "entry_time": 1796056200000,
       "exit_time": 1796056200000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 778.79041,
+      "exit": 773.9852731702999,
+      "quantity": 0.000496791225677523,
+      "margin": 0.012896541410993355,
+      "leverage": 30.0,
+      "gross_pnl": 0.0023871498151748793,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.0023871498151748793,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796056260000,
+      "exit_time": 1796056380000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 772.663475,
+      "exit": 778.20347211575,
+      "quantity": 0.0005934158292975439,
+      "margin": 0.015283691226168234,
+      "leverage": 30.0,
+      "gross_pnl": -0.003287521982748786,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.003287521982748786,
+      "reason": "STOP LOSS",
+      "entry_time": 1796056440000,
+      "exit_time": 1796056500000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796056260000
+  "processed_until": 1796056560000
 }
