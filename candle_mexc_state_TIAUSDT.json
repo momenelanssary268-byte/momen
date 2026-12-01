@@ -1,22 +1,7 @@
 {
-  "balance": 3.5480750000003396,
+  "balance": 3.0233250000003395,
   "symbol": "TIAUSDT",
-  "position": {
-    "symbol": "TIAUSDT",
-    "side": "LONG",
-    "entry": 0.34197089999999997,
-    "stop": 0.338551191,
-    "target": 0.3429968127,
-    "quantity": 146.21127119295824,
-    "margin": 1.0,
-    "entry_fee": 0.0,
-    "entry_time": 1796126160000,
-    "fee_rate": 0.0,
-    "slippage_rate": 0.0005,
-    "leverage": 50.0,
-    "strategy_version": 1,
-    "analysis": "5 consecutive red 1m candles"
-  },
+  "position": null,
   "history": [
     {
       "symbol": "TIAUSDT",
@@ -2057,7 +2042,24 @@
       "entry_time": 1796123700000,
       "exit_time": 1796123880000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "TIAUSDT",
+      "side": "LONG",
+      "entry": 0.34197089999999997,
+      "exit": 0.33838191540449997,
+      "quantity": 146.21127119295824,
+      "margin": 1.0,
+      "leverage": 50.0,
+      "gross_pnl": -0.52475,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.52475,
+      "reason": "STOP LOSS",
+      "entry_time": 1796126160000,
+      "exit_time": 1796133420000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796133120000
+  "processed_until": 1796133420000
 }
