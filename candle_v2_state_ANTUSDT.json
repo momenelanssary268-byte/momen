@@ -1,21 +1,21 @@
 {
-  "balance": 0.04407776847688784,
+  "balance": 0.046949437076656664,
   "symbol": "ANTUSDT",
   "position": {
     "symbol": "ANTUSDT",
-    "side": "SHORT",
-    "entry": 106.62666000000002,
-    "stop": 107.69292660000002,
-    "target": 106.30678002000002,
-    "quantity": 0.021308460018245563,
-    "margin": 0.045440998429781276,
-    "entry_fee": 0.001363229952893438,
-    "entry_time": 1796094180000,
+    "side": "LONG",
+    "entry": 106.343145,
+    "stop": 105.27971355000001,
+    "target": 106.66217443500001,
+    "quantity": 0.022757217459727398,
+    "margin": 0.048401481522326456,
+    "entry_fee": 0.0014520444456697934,
+    "entry_time": 1796094540000,
     "fee_rate": 0.0006,
     "slippage_rate": 0.0005,
     "leverage": 50.0,
     "strategy_version": 1,
-    "analysis": "5 consecutive green 1m candles"
+    "analysis": "5 consecutive red 1m candles"
   },
   "history": [
     {
@@ -1445,7 +1445,24 @@
       "entry_time": 1796092200000,
       "exit_time": 1796092320000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ANTUSDT",
+      "side": "SHORT",
+      "entry": 106.62666000000002,
+      "exit": 106.35993341001002,
+      "quantity": 0.021308460018245563,
+      "margin": 0.045440998429781276,
+      "leverage": 50.0,
+      "gross_pnl": 0.005683532878604896,
+      "entry_fee": 0.001363229952893438,
+      "exit_fee": 0.0013598198331662753,
+      "net_pnl": 0.0029604830925451823,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796094180000,
+      "exit_time": 1796094420000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796094360000
+  "processed_until": 1796094660000
 }
