@@ -1,21 +1,21 @@
 {
-  "balance": 0.07117172378242388,
+  "balance": 0.0662085629127395,
   "symbol": "NEARUSDT",
   "position": {
     "symbol": "NEARUSDT",
-    "side": "LONG",
-    "entry": 3.331665,
-    "stop": 3.3094539000000003,
-    "target": 3.3538761,
-    "quantity": 0.6408662676087531,
-    "margin": 0.07117172378242388,
+    "side": "SHORT",
+    "entry": 3.3273355000000002,
+    "stop": 3.349517736666667,
+    "target": 3.3051532633333336,
+    "quantity": 0.5969511903389919,
+    "margin": 0.0662085629127395,
     "entry_fee": 0.0,
-    "entry_time": 1796150280000,
+    "entry_time": 1796151120000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 30.0,
     "strategy_version": 1,
-    "analysis": "price +0.665% over the last 5m"
+    "analysis": "price -0.120% over the last 5m"
   },
   "history": [
     {
@@ -2992,7 +2992,41 @@
       "entry_time": 1796149980000,
       "exit_time": 1796150220000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 3.331665,
+      "exit": 3.3521991619500002,
+      "quantity": 0.6408662676087531,
+      "margin": 0.07117172378242388,
+      "leverage": 30.0,
+      "gross_pnl": 0.013159651727370257,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.013159651727370257,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796150280000,
+      "exit_time": 1796151000000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 3.3516749999999997,
+      "exit": 3.32766583475,
+      "quantity": 0.7548289333822117,
+      "margin": 0.08433137550979414,
+      "leverage": 30.0,
+      "gross_pnl": -0.01812281259705465,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.01812281259705465,
+      "reason": "STOP LOSS",
+      "entry_time": 1796151060000,
+      "exit_time": 1796151060000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796150880000
+  "processed_until": 1796151180000
 }
