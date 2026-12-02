@@ -1,13 +1,28 @@
 {
-  "balance": 0.0007242492111632785,
-  "equity": 0.0007242492111632785,
+  "balance": 0.0007025217348283802,
+  "equity": 0.0005155296143491803,
   "closed_trades": 149,
   "wins": 96,
   "losses": 53,
   "win_rate_pct": 64.42953020134229,
   "net_realized_pnl": -9.999275750788852,
   "profit_factor": 0.5594150000266493,
-  "open_position": null,
+  "open_position": {
+    "symbol": "TRUMPUSDT",
+    "side": "SHORT",
+    "entry": 0.8362816500000001,
+    "stop": 0.8446444665000001,
+    "target": 0.8312639601000001,
+    "quantity": 0.04330175193747695,
+    "margin": 0.0007242492111632785,
+    "entry_fee": 2.1727476334898355e-05,
+    "entry_time": 1796172780000,
+    "fee_rate": 0.0006,
+    "slippage_rate": 0.0005,
+    "leverage": 50.0,
+    "strategy_version": 1,
+    "analysis": "5 consecutive green 1m candles"
+  },
   "warnings": [],
   "paper_only": true,
   "source": "bitget",
@@ -20,5 +35,5 @@
   "start_balance": 10.0,
   "fee_per_side": 0.0006,
   "slippage_per_side": 0.0005,
-  "last_close": 0.8312
+  "last_close": 0.8406
 }
