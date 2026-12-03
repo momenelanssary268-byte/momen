@@ -1,21 +1,21 @@
 {
-  "balance": 21.230105450000384,
+  "balance": 22.018310500000386,
   "symbol": "BTCUSDT",
   "position": {
     "symbol": "BTCUSDT",
-    "side": "SHORT",
-    "entry": 52156.40875,
-    "stop": 52677.972837500005,
-    "target": 51634.8446625,
-    "quantity": 0.0019173099221483495,
+    "side": "LONG",
+    "entry": 53823.49829999999,
+    "stop": 53285.26331699999,
+    "target": 54361.733282999994,
+    "quantity": 0.0018579245712090776,
     "margin": 10.0,
     "entry_fee": 0.01,
-    "entry_time": 1796331960000,
+    "entry_time": 1796332860000,
     "fee_rate": 0.0001,
     "slippage_rate": 0.0005,
     "leverage": 10.0,
     "strategy_version": 1,
-    "analysis": "price -0.975% over the last 5m"
+    "analysis": "price +3.281% over the last 5m"
   },
   "history": [
     {
@@ -1904,7 +1904,58 @@
       "entry_time": 1796331660000,
       "exit_time": 1796331900000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "SHORT",
+      "entry": 52156.40875,
+      "exit": 52704.31182391875,
+      "quantity": 0.0019173099221483495,
+      "margin": 10.0,
+      "leverage": 10.0,
+      "gross_pnl": -1.050500000000002,
+      "entry_fee": 0.01,
+      "exit_fee": 0.01010505,
+      "net_pnl": -1.070605050000002,
+      "reason": "STOP LOSS",
+      "entry_time": 1796331960000,
+      "exit_time": 1796332680000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "LONG",
+      "entry": 52711.54259999999,
+      "exit": 53212.038696986994,
+      "quantity": 0.0018971176912587645,
+      "margin": 10.0,
+      "leverage": 10.0,
+      "gross_pnl": 0.9495000000000016,
+      "entry_fee": 0.01,
+      "exit_fee": 0.01009495,
+      "net_pnl": 0.9294050500000015,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796332740000,
+      "exit_time": 1796332740000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "LONG",
+      "entry": 53321.6475,
+      "exit": 53827.9365430125,
+      "quantity": 0.0018754109201145745,
+      "margin": 10.0,
+      "leverage": 10.0,
+      "gross_pnl": 0.9495000000000082,
+      "entry_fee": 0.01,
+      "exit_fee": 0.01009495,
+      "net_pnl": 0.9294050500000082,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796332800000,
+      "exit_time": 1796332800000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796332620000
+  "processed_until": 1796332920000
 }

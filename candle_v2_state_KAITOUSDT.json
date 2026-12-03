@@ -1,22 +1,7 @@
 {
-  "balance": 6.72071453500005,
+  "balance": 6.165149385000053,
   "symbol": "KAITOUSDT",
-  "position": {
-    "symbol": "KAITOUSDT",
-    "side": "SHORT",
-    "entry": 0.1489255,
-    "stop": 0.15041475499999998,
-    "target": 0.1484787235,
-    "quantity": 335.7383389681418,
-    "margin": 1.0,
-    "entry_fee": 0.03,
-    "entry_time": 1796331540000,
-    "fee_rate": 0.0006,
-    "slippage_rate": 0.0005,
-    "leverage": 50.0,
-    "strategy_version": 1,
-    "analysis": "5 consecutive green 1m candles"
-  },
+  "position": null,
   "history": [
     {
       "symbol": "KAITOUSDT",
@@ -357,7 +342,24 @@
       "entry_time": 1796328420000,
       "exit_time": 1796328600000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "KAITOUSDT",
+      "side": "SHORT",
+      "entry": 0.1489255,
+      "exit": 0.15048996237749998,
+      "quantity": 335.7383389681418,
+      "margin": 1.0,
+      "leverage": 50.0,
+      "gross_pnl": -0.5252499999999974,
+      "entry_fee": 0.03,
+      "exit_fee": 0.030315149999999996,
+      "net_pnl": -0.5855651499999974,
+      "reason": "STOP LOSS",
+      "entry_time": 1796331540000,
+      "exit_time": 1796332620000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796332560000
+  "processed_until": 1796332860000
 }
