@@ -1,22 +1,7 @@
 {
-  "balance": 3.8754000000004303,
+  "balance": 3.3506500000004276,
   "symbol": "SOLUSDT",
-  "position": {
-    "symbol": "SOLUSDT",
-    "side": "LONG",
-    "entry": 65.27261999999999,
-    "stop": 64.61989379999999,
-    "target": 65.46843786,
-    "quantity": 0.7660179720072522,
-    "margin": 1.0,
-    "entry_fee": 0.0,
-    "entry_time": 1796293980000,
-    "fee_rate": 0.0,
-    "slippage_rate": 0.0005,
-    "leverage": 50.0,
-    "strategy_version": 1,
-    "analysis": "5 consecutive red 1m candles"
-  },
+  "position": null,
   "history": [
     {
       "symbol": "SOLUSDT",
@@ -2278,7 +2263,24 @@
       "entry_time": 1796288220000,
       "exit_time": 1796289840000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "LONG",
+      "entry": 65.27261999999999,
+      "exit": 64.58758385309999,
+      "quantity": 0.7660179720072522,
+      "margin": 1.0,
+      "leverage": 50.0,
+      "gross_pnl": -0.5247500000000027,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.5247500000000027,
+      "reason": "STOP LOSS",
+      "entry_time": 1796293980000,
+      "exit_time": 1796295240000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796295060000
+  "processed_until": 1796295360000
 }
