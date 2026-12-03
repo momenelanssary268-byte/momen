@@ -1,21 +1,21 @@
 {
-  "balance": 0.1862007123749087,
+  "balance": 0.1750398398131496,
   "symbol": "NEARUSDT",
   "position": {
     "symbol": "NEARUSDT",
-    "side": "SHORT",
-    "entry": 3.2933525,
-    "stop": 3.326286025,
-    "target": 3.2604189750000003,
-    "quantity": 1.1307669760519634,
-    "margin": 0.1862007123749087,
+    "side": "LONG",
+    "entry": 3.303651,
+    "stop": 3.27061449,
+    "target": 3.33668751,
+    "quantity": 1.0596751279911203,
+    "margin": 0.1750398398131496,
     "entry_fee": 0.0,
-    "entry_time": 1796305980000,
+    "entry_time": 1796306460000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price -1.259% over the last 5m"
+    "analysis": "price +0.334% over the last 5m"
   },
   "history": [
     {
@@ -3315,7 +3315,41 @@
       "entry_time": 1796305680000,
       "exit_time": 1796305920000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SHORT",
+      "entry": 3.2933525,
+      "exit": 3.2620491844875,
+      "quantity": 1.1307669760519634,
+      "margin": 0.1862007123749087,
+      "leverage": 20.0,
+      "gross_pnl": 0.03539675542247012,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.03539675542247012,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796305980000,
+      "exit_time": 1796306280000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SHORT",
+      "entry": 3.2653665000000003,
+      "exit": 3.2996691750825002,
+      "quantity": 1.3572593936844688,
+      "margin": 0.22159746779737882,
+      "leverage": 20.0,
+      "gross_pnl": -0.04655762798422922,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.04655762798422922,
+      "reason": "STOP LOSS",
+      "entry_time": 1796306340000,
+      "exit_time": 1796306400000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796306160000
+  "processed_until": 1796306460000
 }
