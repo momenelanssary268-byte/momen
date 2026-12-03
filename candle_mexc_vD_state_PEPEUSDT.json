@@ -1,21 +1,21 @@
 {
-  "balance": 4.534522926928366e-08,
+  "balance": 4.010352942974989e-08,
   "symbol": "PEPEUSDT",
   "position": {
     "symbol": "PEPEUSDT",
-    "side": "LONG",
-    "entry": 3.3654818999999998e-06,
-    "stop": 3.3486544905e-06,
-    "target": 3.3856747913999996e-06,
-    "quantity": 0.6804859340970651,
-    "margin": 4.5803261888165314e-08,
-    "entry_fee": 4.580326188816531e-10,
-    "entry_time": 1796310180000,
+    "side": "SHORT",
+    "entry": 3.41059385e-06,
+    "stop": 3.4276468192499998e-06,
+    "target": 3.3901302869e-06,
+    "quantity": 0.5938645492134155,
+    "margin": 4.0508615585605944e-08,
+    "entry_fee": 4.050861558560595e-10,
+    "entry_time": 1796311140000,
     "fee_rate": 0.0002,
     "slippage_rate": 0.0005,
     "leverage": 50.0,
     "strategy_version": 1,
-    "analysis": "5 consecutive red 1m candles"
+    "analysis": "5 consecutive green 1m candles"
   },
   "history": [
     {
@@ -4165,7 +4165,41 @@
       "entry_time": 1796307000000,
       "exit_time": 1796307060000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "side": "LONG",
+      "entry": 3.3654818999999998e-06,
+      "exit": 3.3839819540042996e-06,
+      "quantity": 0.6804859340970651,
+      "margin": 4.5803261888165314e-08,
+      "leverage": 50.0,
+      "gross_pnl": 1.2589026529962137e-08,
+      "entry_fee": 4.580326188816531e-10,
+      "exit_fee": 4.6055042418764557e-10,
+      "net_pnl": 1.1670443486892839e-08,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796310180000,
+      "exit_time": 1796311020000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "side": "SHORT",
+      "entry": 3.3768107500000003e-06,
+      "exit": 3.395391651151875e-06,
+      "quantity": 0.8510057215237506,
+      "margin": 5.747370537505815e-08,
+      "leverage": 50.0,
+      "gross_pnl": -1.5812453191312786e-08,
+      "entry_fee": 5.747370537505816e-10,
+      "exit_fee": 5.778995443888441e-10,
+      "net_pnl": -1.6965089789452212e-08,
+      "reason": "STOP LOSS",
+      "entry_time": 1796311080000,
+      "exit_time": 1796311080000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796310960000
+  "processed_until": 1796311260000
 }
