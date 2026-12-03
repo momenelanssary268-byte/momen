@@ -1,21 +1,21 @@
 {
-  "balance": 9.723611925452918e-09,
+  "balance": 9.047062552139867e-09,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "LONG",
-    "entry": 702.25095,
-    "stop": 697.5692769999999,
-    "target": 706.932623,
-    "quantity": 4.1539047795319825e-10,
-    "margin": 9.723611925452918e-09,
+    "side": "SHORT",
+    "entry": 696.801425,
+    "stop": 701.4467678333333,
+    "target": 692.1560821666667,
+    "quantity": 3.895110813876364e-10,
+    "margin": 9.047062552139867e-09,
     "entry_fee": 0.0,
-    "entry_time": 1796300520000,
+    "entry_time": 1796301060000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 30.0,
     "strategy_version": 1,
-    "analysis": "price +0.333% over the last 5m"
+    "analysis": "price -0.884% over the last 5m"
   },
   "history": [
     {
@@ -8772,7 +8772,41 @@
       "entry_time": 1796300400000,
       "exit_time": 1796300460000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 702.25095,
+      "exit": 697.2204923615,
+      "quantity": 4.1539047795319825e-10,
+      "margin": 9.723611925452918e-09,
+      "leverage": 30.0,
+      "gross_pnl": -2.089604202779842e-09,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -2.089604202779842e-09,
+      "reason": "STOP LOSS",
+      "entry_time": 1796300520000,
+      "exit_time": 1796300880000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 699.19023,
+      "exit": 694.8762262809,
+      "quantity": 3.275506748430857e-10,
+      "margin": 7.634007722673077e-09,
+      "leverage": 30.0,
+      "gross_pnl": 1.4130548294667913e-09,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 1.4130548294667913e-09,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796300940000,
+      "exit_time": 1796301000000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796300760000
+  "processed_until": 1796301060000
 }
