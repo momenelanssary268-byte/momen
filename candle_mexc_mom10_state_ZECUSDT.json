@@ -1,7 +1,22 @@
 {
-  "balance": 26.105289900001463,
+  "balance": 24.955789900001474,
   "symbol": "ZECUSDT",
-  "position": null,
+  "position": {
+    "symbol": "ZECUSDT",
+    "side": "SHORT",
+    "entry": 808.49555,
+    "stop": 816.5805055,
+    "target": 800.4105945,
+    "quantity": 0.12368651874459916,
+    "margin": 10.0,
+    "entry_fee": 0.0,
+    "entry_time": 1796307360000,
+    "fee_rate": 0.0,
+    "slippage_rate": 0.0005,
+    "leverage": 10.0,
+    "strategy_version": 1,
+    "analysis": "price -2.546% over the last 5m"
+  },
   "history": [
     {
       "symbol": "ZECUSDT",
@@ -4371,7 +4386,58 @@
       "entry_time": 1796307060000,
       "exit_time": 1796307060000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 822.000795,
+      "exit": 813.3738966564752,
+      "quantity": 0.12165438355810836,
+      "margin": 10.0,
+      "leverage": 10.0,
+      "gross_pnl": -1.049499999999986,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -1.049499999999986,
+      "reason": "STOP LOSS",
+      "entry_time": 1796307120000,
+      "exit_time": 1796307120000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 814.477035,
+      "exit": 805.929098517675,
+      "quantity": 0.12277817016657812,
+      "margin": 10.0,
+      "leverage": 10.0,
+      "gross_pnl": -1.049499999999998,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -1.049499999999998,
+      "reason": "STOP LOSS",
+      "entry_time": 1796307180000,
+      "exit_time": 1796307180000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 804.0318149999999,
+      "exit": 811.6660970834249,
+      "quantity": 0.12437318789431237,
+      "margin": 10.0,
+      "leverage": 10.0,
+      "gross_pnl": 0.9494999999999972,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.9494999999999972,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796307240000,
+      "exit_time": 1796307300000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796307060000
+  "processed_until": 1796307360000
 }
