@@ -1,22 +1,7 @@
 {
-  "balance": 0.022417315016557367,
+  "balance": 0.005695756498344486,
   "symbol": "TIAUSDT",
-  "position": {
-    "symbol": "TIAUSDT",
-    "side": "LONG",
-    "entry": 0.30125054999999995,
-    "stop": 0.29823804449999997,
-    "target": 0.30215430164999996,
-    "quantity": 3.7207093923243244,
-    "margin": 0.022417315016557367,
-    "entry_fee": 0.0,
-    "entry_time": 1796299200000,
-    "fee_rate": 0.0,
-    "slippage_rate": 0.0005,
-    "leverage": 50.0,
-    "strategy_version": 1,
-    "analysis": "5 consecutive red 1m candles"
-  },
+  "position": null,
   "history": [
     {
       "symbol": "TIAUSDT",
@@ -2873,7 +2858,58 @@
       "entry_time": 1796298360000,
       "exit_time": 1796298720000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "TIAUSDT",
+      "side": "LONG",
+      "entry": 0.30125054999999995,
+      "exit": 0.29808892547774996,
+      "quantity": 3.7207093923243244,
+      "margin": 0.022417315016557367,
+      "leverage": 50.0,
+      "gross_pnl": -0.011763486054938462,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.011763486054938462,
+      "reason": "STOP LOSS",
+      "entry_time": 1796299200000,
+      "exit_time": 1796299620000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "TIAUSDT",
+      "side": "LONG",
+      "entry": 0.29424704999999995,
+      "exit": 0.29115892721024994,
+      "quantity": 1.8103544218402372,
+      "margin": 0.010653828961618905,
+      "leverage": 50.0,
+      "gross_pnl": -0.005590596747609547,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.005590596747609547,
+      "reason": "STOP LOSS",
+      "entry_time": 1796299740000,
+      "exit_time": 1796299740000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "TIAUSDT",
+      "side": "LONG",
+      "entry": 0.29044515,
+      "exit": 0.291170827207275,
+      "quantity": 0.8716331145500894,
+      "margin": 0.005063232214009358,
+      "leverage": 50.0,
+      "gross_pnl": 0.0006325242843351283,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.0006325242843351283,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796299800000,
+      "exit_time": 1796299860000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796299560000
+  "processed_until": 1796299860000
 }
