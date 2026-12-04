@@ -1,21 +1,21 @@
 {
-  "balance": 1.7569338382941096e-12,
+  "balance": 1.6344140395113416e-12,
   "symbol": "NEARUSDT",
   "position": {
     "symbol": "NEARUSDT",
-    "side": "LONG",
-    "entry": 2.9564775,
-    "stop": 2.93676765,
-    "target": 2.97618735,
-    "quantity": 1.782797777044584e-11,
-    "margin": 1.7569338382941096e-12,
+    "side": "SHORT",
+    "entry": 2.934532,
+    "stop": 2.9540955466666667,
+    "target": 2.914968453333333,
+    "quantity": 1.6708770320221504e-11,
+    "margin": 1.6344140395113416e-12,
     "entry_fee": 0.0,
-    "entry_time": 1796426640000,
+    "entry_time": 1796426880000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 30.0,
     "strategy_version": 1,
-    "analysis": "price +1.477% over the last 5m"
+    "analysis": "price -0.441% over the last 5m"
   },
   "history": [
     {
@@ -11764,7 +11764,41 @@
       "entry_time": 1796426460000,
       "exit_time": 1796426580000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 2.9564775,
+      "exit": 2.974699256325,
+      "quantity": 1.782797777044584e-11,
+      "margin": 1.7569338382941096e-12,
+      "leverage": 30.0,
+      "gross_pnl": 3.2485706670058093e-13,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 3.2485706670058093e-13,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796426640000,
+      "exit_time": 1796426700000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 2.971485,
+      "exit": 2.9501992624500004,
+      "quantity": 2.1017682118483088e-11,
+      "margin": 2.0817909049946905e-12,
+      "leverage": 30.0,
+      "gross_pnl": -4.4737686548334887e-13,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -4.4737686548334887e-13,
+      "reason": "STOP LOSS",
+      "entry_time": 1796426760000,
+      "exit_time": 1796426820000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796426640000
+  "processed_until": 1796426940000
 }
