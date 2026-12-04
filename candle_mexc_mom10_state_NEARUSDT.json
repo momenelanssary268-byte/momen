@@ -1,7 +1,22 @@
 {
-  "balance": 0.4261085727272809,
+  "balance": 0.30550170465214105,
   "symbol": "NEARUSDT",
-  "position": null,
+  "position": {
+    "symbol": "NEARUSDT",
+    "side": "SHORT",
+    "entry": 2.9235375,
+    "stop": 2.952772875,
+    "target": 2.8943021250000003,
+    "quantity": 1.0449727586943593,
+    "margin": 0.30550170465214105,
+    "entry_fee": 0.0,
+    "entry_time": 1796425440000,
+    "fee_rate": 0.0,
+    "slippage_rate": 0.0005,
+    "leverage": 10.0,
+    "strategy_version": 1,
+    "analysis": "price -0.442% over the last 5m"
+  },
   "history": [
     {
       "symbol": "NEARUSDT",
@@ -5646,7 +5661,58 @@
       "entry_time": 1796424900000,
       "exit_time": 1796425140000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 2.9534759999999998,
+      "exit": 2.9224792693799997,
+      "quantity": 1.4427358567575324,
+      "margin": 0.4261085727272809,
+      "leverage": 10.0,
+      "gross_pnl": -0.04472009470772825,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.04472009470772825,
+      "reason": "STOP LOSS",
+      "entry_time": 1796425200000,
+      "exit_time": 1796425200000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SHORT",
+      "entry": 2.9195395,
+      "exit": 2.9502092624475,
+      "quantity": 1.306330940271754,
+      "margin": 0.38138847801955267,
+      "leverage": 10.0,
+      "gross_pnl": -0.040064859615953824,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.040064859615953824,
+      "reason": "STOP LOSS",
+      "entry_time": 1796425260000,
+      "exit_time": 1796425260000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 2.9534759999999998,
+      "exit": 2.9224792693799997,
+      "quantity": 1.1556674860523628,
+      "margin": 0.3413236184035988,
+      "leverage": 10.0,
+      "gross_pnl": -0.03582191375145779,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.03582191375145779,
+      "reason": "STOP LOSS",
+      "entry_time": 1796425320000,
+      "exit_time": 1796425380000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796425140000
+  "processed_until": 1796425440000
 }
