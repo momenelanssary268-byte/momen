@@ -1,22 +1,7 @@
 {
-  "balance": 25.49830677949031,
+  "balance": 27.351306779490315,
   "symbol": "SOLUSDT",
-  "position": {
-    "symbol": "SOLUSDT",
-    "side": "LONG",
-    "entry": 56.818394999999995,
-    "stop": 55.68202709999999,
-    "target": 57.9547629,
-    "quantity": 1.7599933965047765,
-    "margin": 10.0,
-    "entry_fee": 0.0,
-    "entry_time": 1796425020000,
-    "fee_rate": 0.0,
-    "slippage_rate": 0.0005,
-    "leverage": 10.0,
-    "strategy_version": 1,
-    "analysis": "price +0.727% over the last 5m"
-  },
+  "position": null,
   "history": [
     {
       "symbol": "SOLUSDT",
@@ -799,7 +784,58 @@
       "entry_time": 1796424780000,
       "exit_time": 1796424960000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "LONG",
+      "entry": 56.818394999999995,
+      "exit": 55.65418608645,
+      "quantity": 1.7599933965047765,
+      "margin": 10.0,
+      "leverage": 10.0,
+      "gross_pnl": -2.0489999999999977,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -2.0489999999999977,
+      "reason": "STOP LOSS",
+      "entry_time": 1796425020000,
+      "exit_time": 1796425560000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SHORT",
+      "entry": 55.14241500000001,
+      "exit": 54.06658648335001,
+      "quantity": 1.8134860433660729,
+      "margin": 10.0,
+      "leverage": 10.0,
+      "gross_pnl": 1.9509999999999976,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 1.9509999999999976,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796425620000,
+      "exit_time": 1796425680000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SHORT",
+      "entry": 53.7731,
+      "exit": 52.723986819,
+      "quantity": 1.8596658924257667,
+      "margin": 10.0,
+      "leverage": 10.0,
+      "gross_pnl": 1.951000000000005,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 1.951000000000005,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796425740000,
+      "exit_time": 1796425740000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796425440000
+  "processed_until": 1796425740000
 }
