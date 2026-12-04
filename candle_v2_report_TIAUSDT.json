@@ -1,13 +1,28 @@
 {
-  "balance": 0.0003240426173107967,
-  "equity": 0.0003240426173107967,
+  "balance": 0.0003143213387914728,
+  "equity": 0.0002457578003686033,
   "closed_trades": 119,
   "wins": 86,
   "losses": 33,
   "win_rate_pct": 72.26890756302521,
   "net_realized_pnl": -9.999675957382705,
   "profit_factor": 0.28061262216330984,
-  "open_position": null,
+  "open_position": {
+    "symbol": "TIAUSDT",
+    "side": "LONG",
+    "entry": 0.29474729999999993,
+    "stop": 0.29179982699999996,
+    "target": 0.29563154189999996,
+    "quantity": 0.05496956499869494,
+    "margin": 0.0003240426173107967,
+    "entry_fee": 9.721278519323899e-06,
+    "entry_time": 1796377560000,
+    "fee_rate": 0.0006,
+    "slippage_rate": 0.0005,
+    "leverage": 50.0,
+    "strategy_version": 1,
+    "analysis": "5 consecutive red 1m candles"
+  },
   "warnings": [],
   "paper_only": true,
   "source": "bitget",
@@ -20,5 +35,5 @@
   "start_balance": 10.0,
   "fee_per_side": 0.0006,
   "slippage_per_side": 0.0005,
-  "last_close": 0.2954
+  "last_close": 0.2935
 }
