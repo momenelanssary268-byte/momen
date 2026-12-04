@@ -1,21 +1,21 @@
 {
-  "balance": 0.15403663225150172,
+  "balance": 0.18720304358803092,
   "symbol": "SUIUSDT",
   "position": {
     "symbol": "SUIUSDT",
-    "side": "SHORT",
-    "entry": 0.6627684500000001,
-    "stop": 0.6693961345,
-    "target": 0.6587918393000001,
-    "quantity": 11.980100426149725,
-    "margin": 0.15880065180567188,
-    "entry_fee": 0.004764019554170156,
-    "entry_time": 1796349360000,
+    "side": "LONG",
+    "entry": 0.6580288499999999,
+    "stop": 0.6514485614999999,
+    "target": 0.6619770230999998,
+    "quantity": 14.664465580898847,
+    "margin": 0.19299282844126897,
+    "entry_fee": 0.005789784853238068,
+    "entry_time": 1796349660000,
     "fee_rate": 0.0006,
     "slippage_rate": 0.0005,
     "leverage": 50.0,
     "strategy_version": 1,
-    "analysis": "5 consecutive green 1m candles"
+    "analysis": "5 consecutive red 1m candles"
   },
   "history": [
     {
@@ -1802,7 +1802,24 @@
       "entry_time": 1796347200000,
       "exit_time": 1796349300000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "SUIUSDT",
+      "side": "SHORT",
+      "entry": 0.6627684500000001,
+      "exit": 0.65912123521965,
+      "quantity": 11.980100426149725,
+      "margin": 0.15880065180567188,
+      "leverage": 50.0,
+      "gross_pnl": 0.04369399934433081,
+      "entry_fee": 0.004764019554170156,
+      "exit_fee": 0.004737803154563558,
+      "net_pnl": 0.0341921766355971,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796349360000,
+      "exit_time": 1796349540000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796349420000
+  "processed_until": 1796349720000
 }
