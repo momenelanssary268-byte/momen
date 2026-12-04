@@ -1,21 +1,21 @@
 {
-  "balance": 0.00037240060072923664,
+  "balance": 0.00023241521119111159,
   "symbol": "NEARUSDT",
   "position": {
     "symbol": "NEARUSDT",
     "side": "SHORT",
-    "entry": 3.168415,
-    "stop": 3.20009915,
-    "target": 3.13673085,
-    "quantity": 0.002350705956948422,
-    "margin": 0.00037240060072923664,
+    "entry": 3.1904040000000005,
+    "stop": 3.2223080400000006,
+    "target": 3.1584999600000003,
+    "quantity": 0.0014569641411627588,
+    "margin": 0.00023241521119111159,
     "entry_fee": 0.0,
-    "entry_time": 1796414640000,
+    "entry_time": 1796415480000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price -0.999% over the last 5m"
+    "analysis": "price -0.125% over the last 5m"
   },
   "history": [
     {
@@ -5270,7 +5270,41 @@
       "entry_time": 1796413320000,
       "exit_time": 1796414580000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SHORT",
+      "entry": 3.168415,
+      "exit": 3.2016991995749997,
+      "quantity": 0.002350705956948422,
+      "margin": 0.00037240060072923664,
+      "leverage": 20.0,
+      "gross_pnl": -7.824136621321199e-05,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -7.824136621321199e-05,
+      "reason": "STOP LOSS",
+      "entry_time": 1796414640000,
+      "exit_time": 1796415240000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 3.2005994999999996,
+      "exit": 3.1670092082475,
+      "quantity": 0.0018381508496519148,
+      "margin": 0.00029415923451602466,
+      "leverage": 20.0,
+      "gross_pnl": -6.174402332491307e-05,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -6.174402332491307e-05,
+      "reason": "STOP LOSS",
+      "entry_time": 1796415300000,
+      "exit_time": 1796415420000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796415180000
+  "processed_until": 1796415480000
 }
