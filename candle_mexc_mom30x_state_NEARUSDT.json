@@ -1,21 +1,21 @@
 {
-  "balance": 6.710115143086159e-10,
+  "balance": 6.242185196481903e-10,
   "symbol": "NEARUSDT",
   "position": {
     "symbol": "NEARUSDT",
-    "side": "LONG",
-    "entry": 3.2076029999999998,
-    "stop": 3.1862189799999996,
-    "target": 3.22898702,
-    "quantity": 6.275821985843785e-09,
-    "margin": 6.710115143086159e-10,
+    "side": "SHORT",
+    "entry": 3.2053965,
+    "stop": 3.22676581,
+    "target": 3.18402719,
+    "quantity": 5.842196305338734e-09,
+    "margin": 6.242185196481903e-10,
     "entry_fee": 0.0,
-    "entry_time": 1796402700000,
+    "entry_time": 1796403180000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 30.0,
     "strategy_version": 1,
-    "analysis": "price +0.723% over the last 5m"
+    "analysis": "price -0.342% over the last 5m"
   },
   "history": [
     {
@@ -10421,7 +10421,41 @@
       "entry_time": 1796401980000,
       "exit_time": 1796402640000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 3.2076029999999998,
+      "exit": 3.22737252649,
+      "quantity": 6.275821985843785e-09,
+      "margin": 6.710115143086159e-10,
+      "leverage": 30.0,
+      "gross_pnl": 1.2407002899566428e-10,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 1.2407002899566428e-10,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796402700000,
+      "exit_time": 1796402940000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 3.233616,
+      "exit": 3.21045253072,
+      "quantity": 7.376400382459885e-09,
+      "margin": 7.950815433042802e-10,
+      "leverage": 30.0,
+      "gross_pnl": -1.7086302365608992e-10,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -1.7086302365608992e-10,
+      "reason": "STOP LOSS",
+      "entry_time": 1796403000000,
+      "exit_time": 1796403120000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796402880000
+  "processed_until": 1796403180000
 }
