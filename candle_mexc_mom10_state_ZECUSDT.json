@@ -1,21 +1,21 @@
 {
-  "balance": 0.06497109032346916,
+  "balance": 0.06367394234273348,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
     "side": "LONG",
-    "entry": 830.4550199999999,
-    "stop": 822.1504697999999,
-    "target": 838.7595701999999,
-    "quantity": 0.0007823553203817008,
-    "margin": 0.06497109032346916,
+    "entry": 833.506545,
+    "stop": 825.17147955,
+    "target": 841.84161045,
+    "quantity": 0.0007639285225136832,
+    "margin": 0.06367394234273348,
     "entry_fee": 0.0,
-    "entry_time": 1796492340000,
+    "entry_time": 1796492700000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 10.0,
     "strategy_version": 1,
-    "analysis": "price +1.328% over the last 5m"
+    "analysis": "price +0.103% over the last 5m"
   },
   "history": [
     {
@@ -11526,7 +11526,41 @@
       "entry_time": 1796491920000,
       "exit_time": 1796492280000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 830.4550199999999,
+      "exit": 838.3401904148999,
+      "quantity": 0.0007823553203817008,
+      "margin": 0.06497109032346916,
+      "leverage": 10.0,
+      "gross_pnl": 0.006169005026213411,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.006169005026213411,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796492340000,
+      "exit_time": 1796492520000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 839.6496149999999,
+      "exit": 830.837492290575,
+      "quantity": 0.0008472593100597394,
+      "margin": 0.07114009534968257,
+      "leverage": 10.0,
+      "gross_pnl": -0.007466153006949101,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.007466153006949101,
+      "reason": "STOP LOSS",
+      "entry_time": 1796492580000,
+      "exit_time": 1796492640000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796492400000
+  "processed_until": 1796492700000
 }
