@@ -1,21 +1,21 @@
 {
-  "balance": 0.10919732448228735,
+  "balance": 0.1070171996260053,
   "symbol": "NEARUSDT",
   "position": {
     "symbol": "NEARUSDT",
-    "side": "LONG",
-    "entry": 2.7723855,
-    "stop": 2.744661645,
-    "target": 2.800109355,
-    "quantity": 0.39387496609792305,
-    "margin": 0.10919732448228735,
+    "side": "SHORT",
+    "entry": 2.7696145,
+    "stop": 2.797310645,
+    "target": 2.7419183549999997,
+    "quantity": 0.38639745576868295,
+    "margin": 0.1070171996260053,
     "entry_fee": 0.0,
-    "entry_time": 1796492340000,
+    "entry_time": 1796493000000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 10.0,
     "strategy_version": 1,
-    "analysis": "price +1.058% over the last 5m"
+    "analysis": "price -0.681% over the last 5m"
   },
   "history": [
     {
@@ -7786,7 +7786,41 @@
       "entry_time": 1796491380000,
       "exit_time": 1796492280000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 2.7723855,
+      "exit": 2.7987093003225003,
+      "quantity": 0.39387496609792305,
+      "margin": 0.10919732448228735,
+      "leverage": 10.0,
+      "gross_pnl": 0.010368285959593328,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.010368285959593328,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796492340000,
+      "exit_time": 1796492820000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 2.8003994999999997,
+      "exit": 2.7710093072474997,
+      "quantity": 0.4269591193752202,
+      "margin": 0.11956561044188067,
+      "leverage": 10.0,
+      "gross_pnl": -0.012548410815875374,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.012548410815875374,
+      "reason": "STOP LOSS",
+      "entry_time": 1796492880000,
+      "exit_time": 1796492940000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796492700000
+  "processed_until": 1796493000000
 }
