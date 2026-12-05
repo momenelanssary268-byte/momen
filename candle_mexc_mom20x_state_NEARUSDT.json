@@ -1,21 +1,21 @@
 {
-  "balance": 1.8802010730031524e-06,
+  "balance": 1.7672047677198173e-06,
   "symbol": "NEARUSDT",
   "position": {
     "symbol": "NEARUSDT",
-    "side": "SHORT",
-    "entry": 2.7646170000000003,
-    "stop": 2.7922631700000005,
-    "target": 2.73697083,
-    "quantity": 1.3601891857014207e-05,
-    "margin": 1.8802010730031524e-06,
+    "side": "LONG",
+    "entry": 2.8244114999999996,
+    "stop": 2.7961673849999995,
+    "target": 2.8526556149999998,
+    "quantity": 1.2513791051479699e-05,
+    "margin": 1.7672047677198173e-06,
     "entry_fee": 0.0,
-    "entry_time": 1796502600000,
+    "entry_time": 1796505900000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price -0.789% over the last 5m"
+    "analysis": "price +1.510% over the last 5m"
   },
   "history": [
     {
@@ -7956,7 +7956,41 @@
       "entry_time": 1796502000000,
       "exit_time": 1796502540000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SHORT",
+      "entry": 2.7646170000000003,
+      "exit": 2.7936593015850004,
+      "quantity": 1.3601891857014207e-05,
+      "margin": 1.8802010730031524e-06,
+      "leverage": 20.0,
+      "gross_pnl": -3.950302454379636e-07,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -3.950302454379636e-07,
+      "reason": "STOP LOSS",
+      "entry_time": 1796502600000,
+      "exit_time": 1796505660000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 2.7903945,
+      "exit": 2.8168892957775,
+      "quantity": 1.0644880697443955e-05,
+      "margin": 1.4851708275651888e-06,
+      "leverage": 20.0,
+      "gross_pnl": 2.820339401546284e-07,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 2.820339401546284e-07,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796505720000,
+      "exit_time": 1796505840000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796505600000
+  "processed_until": 1796505900000
 }
