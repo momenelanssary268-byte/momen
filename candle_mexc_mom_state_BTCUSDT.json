@@ -1,21 +1,21 @@
 {
-  "balance": 4.8250438381095515,
+  "balance": 3.8477263229081182,
   "symbol": "BTCUSDT",
   "position": {
     "symbol": "BTCUSDT",
     "side": "LONG",
-    "entry": 41916.1476,
-    "stop": 41496.986123999995,
-    "target": 42335.309076,
-    "quantity": 0.0011522704228242035,
-    "margin": 4.829873711821373,
-    "entry_fee": 0.004829873711821373,
-    "entry_time": 1796477220000,
+    "entry": 42101.6403,
+    "stop": 41680.623897,
+    "target": 42522.656703,
+    "quantity": 0.0009148284659134593,
+    "margin": 3.8515779008089273,
+    "entry_fee": 0.0038515779008089276,
+    "entry_time": 1796477940000,
     "fee_rate": 0.0001,
     "slippage_rate": 0.0005,
     "leverage": 10.0,
     "strategy_version": 1,
-    "analysis": "price +0.561% over the last 5m"
+    "analysis": "price +1.279% over the last 5m"
   },
   "history": [
     {
@@ -4335,7 +4335,41 @@
       "entry_time": 1796476380000,
       "exit_time": 1796477160000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "LONG",
+      "entry": 41916.1476,
+      "exit": 41476.237630938,
+      "quantity": 0.0011522704228242035,
+      "margin": 4.829873711821373,
+      "leverage": 10.0,
+      "gross_pnl": -0.5068952460556515,
+      "entry_fee": 0.004829873711821373,
+      "exit_fee": 0.004779184187215807,
+      "net_pnl": -0.5165043039546887,
+      "reason": "STOP LOSS",
+      "entry_time": 1796477220000,
+      "exit_time": 1796477700000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "SHORT",
+      "entry": 41586.196500000005,
+      "exit": 42023.059494232504,
+      "quantity": 0.0010372118084582907,
+      "margin": 4.313369407866684,
+      "leverage": 10.0,
+      "gross_pnl": -0.45311945629639383,
+      "entry_fee": 0.004313369407866684,
+      "exit_fee": 0.004358681353496324,
+      "net_pnl": -0.46179150705775684,
+      "reason": "STOP LOSS",
+      "entry_time": 1796477760000,
+      "exit_time": 1796477880000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796477640000
+  "processed_until": 1796477940000
 }
