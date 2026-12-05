@@ -1,21 +1,21 @@
 {
-  "balance": 0.5159688925642486,
+  "balance": 0.5057137541300106,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "LONG",
-    "entry": 908.9442449999999,
-    "stop": 899.8548025499999,
-    "target": 918.0336874499999,
-    "quantity": 0.0056765736226675675,
-    "margin": 0.5159688925642486,
+    "side": "SHORT",
+    "entry": 888.9553000000001,
+    "stop": 897.8448530000001,
+    "target": 880.0657470000001,
+    "quantity": 0.005688854705405441,
+    "margin": 0.5057137541300106,
     "entry_fee": 0.0,
-    "entry_time": 1796429880000,
+    "entry_time": 1796430780000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 10.0,
     "strategy_version": 1,
-    "analysis": "price +1.221% over the last 5m"
+    "analysis": "price -1.724% over the last 5m"
   },
   "history": [
     {
@@ -8891,7 +8891,41 @@
       "entry_time": 1796429520000,
       "exit_time": 1796429820000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 908.9442449999999,
+      "exit": 899.404875148725,
+      "quantity": 0.0056765736226675675,
+      "margin": 0.5159688925642486,
+      "leverage": 10.0,
+      "gross_pnl": -0.054150935274617645,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.054150935274617645,
+      "reason": "STOP LOSS",
+      "entry_time": 1796429880000,
+      "exit_time": 1796430600000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 899.1502,
+      "exit": 890.603777349,
+      "quantity": 0.0051361603132561275,
+      "margin": 0.46181795728963093,
+      "leverage": 10.0,
+      "gross_pnl": 0.04389579684037972,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.04389579684037972,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796430660000,
+      "exit_time": 1796430720000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796430540000
+  "processed_until": 1796430840000
 }
