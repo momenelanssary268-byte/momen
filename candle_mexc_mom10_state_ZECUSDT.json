@@ -1,21 +1,21 @@
 {
-  "balance": 0.2706735616513836,
+  "balance": 0.21681628904511585,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "SHORT",
-    "entry": 811.9938000000001,
-    "stop": 820.1137380000001,
-    "target": 803.873862,
-    "quantity": 0.003333443699340852,
-    "margin": 0.2706735616513836,
+    "side": "LONG",
+    "entry": 822.7811849999999,
+    "stop": 814.55337315,
+    "target": 831.0089968499999,
+    "quantity": 0.00263516343102955,
+    "margin": 0.21681628904511585,
     "entry_fee": 0.0,
-    "entry_time": 1796436120000,
+    "entry_time": 1796436540000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 10.0,
     "strategy_version": 1,
-    "analysis": "price -0.146% over the last 5m"
+    "analysis": "price +1.205% over the last 5m"
   },
   "history": [
     {
@@ -9299,7 +9299,41 @@
       "entry_time": 1796435940000,
       "exit_time": 1796436060000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 811.9938000000001,
+      "exit": 820.5237948690001,
+      "quantity": 0.003333443699340852,
+      "margin": 0.2706735616513836,
+      "leverage": 10.0,
+      "gross_pnl": -0.028434257651477866,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.028434257651477866,
+      "reason": "STOP LOSS",
+      "entry_time": 1796436120000,
+      "exit_time": 1796436360000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 826.603095,
+      "exit": 817.9278955179751,
+      "quantity": 0.002930539523323533,
+      "margin": 0.24223930399990576,
+      "leverage": 10.0,
+      "gross_pnl": -0.025423014954789918,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.025423014954789918,
+      "reason": "STOP LOSS",
+      "entry_time": 1796436420000,
+      "exit_time": 1796436480000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796436240000
+  "processed_until": 1796436540000
 }
