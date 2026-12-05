@@ -1,21 +1,21 @@
 {
-  "balance": 2.4260405483928076,
+  "balance": 1.9289448400271216,
   "symbol": "NEARUSDT",
   "position": {
     "symbol": "NEARUSDT",
-    "side": "LONG",
-    "entry": 2.8784384999999997,
-    "stop": 2.8208697299999996,
-    "target": 2.9360072699999997,
-    "quantity": 8.42832163477805,
-    "margin": 2.4260405483928076,
+    "side": "SHORT",
+    "entry": 2.810594,
+    "stop": 2.8668058800000003,
+    "target": 2.75438212,
+    "quantity": 6.8631216035724885,
+    "margin": 1.9289448400271216,
     "entry_fee": 0.0,
-    "entry_time": 1796455140000,
+    "entry_time": 1796461440000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 10.0,
     "strategy_version": 1,
-    "analysis": "price +1.697% over the last 5m"
+    "analysis": "price -0.916% over the last 5m"
   },
   "history": [
     {
@@ -2108,7 +2108,24 @@
       "entry_time": 1796449980000,
       "exit_time": 1796455080000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 2.8784384999999997,
+      "exit": 2.8194592951349997,
+      "quantity": 8.42832163477805,
+      "margin": 2.4260405483928076,
+      "leverage": 10.0,
+      "gross_pnl": -0.497095708365686,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.497095708365686,
+      "reason": "STOP LOSS",
+      "entry_time": 1796455140000,
+      "exit_time": 1796461380000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796461080000
+  "processed_until": 1796461440000
 }
