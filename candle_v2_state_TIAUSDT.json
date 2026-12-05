@@ -1,22 +1,7 @@
 {
-  "balance": 3.5280299350875565e-08,
+  "balance": 3.8741043753813054e-08,
   "symbol": "TIAUSDT",
-  "position": {
-    "symbol": "TIAUSDT",
-    "side": "SHORT",
-    "entry": 0.2332833,
-    "stop": 0.235616133,
-    "target": 0.2325834501,
-    "quantity": 7.795552152633434e-06,
-    "margin": 3.637144262976862e-08,
-    "entry_fee": 1.0911432788930586e-09,
-    "entry_time": 1796469240000,
-    "fee_rate": 0.0006,
-    "slippage_rate": 0.0005,
-    "leverage": 50.0,
-    "strategy_version": 1,
-    "analysis": "5 consecutive green 1m candles"
-  },
+  "position": null,
   "history": [
     {
       "symbol": "TIAUSDT",
@@ -2635,7 +2620,24 @@
       "entry_time": 1796466780000,
       "exit_time": 1796466900000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "TIAUSDT",
+      "side": "SHORT",
+      "entry": 0.2332833,
+      "exit": 0.23269974182505,
+      "quantity": 7.795552152633434e-06,
+      "margin": 3.637144262976862e-08,
+      "leverage": 50.0,
+      "gross_pnl": 4.549158186918394e-09,
+      "entry_fee": 1.0911432788930586e-09,
+      "exit_fee": 1.0884137839809075e-09,
+      "net_pnl": 2.3696011240444283e-09,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796469240000,
+      "exit_time": 1796469300000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796469240000
+  "processed_until": 1796469540000
 }
