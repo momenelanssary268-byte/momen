@@ -1,21 +1,21 @@
 {
-  "balance": 0.36257163695077843,
+  "balance": 0.35529319353123967,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "SHORT",
-    "entry": 828.1657100000001,
-    "stop": 836.4473671000001,
-    "target": 819.8840529000001,
-    "quantity": 0.0043780083209528,
-    "margin": 0.36257163695077843,
+    "side": "LONG",
+    "entry": 841.150365,
+    "stop": 832.73886135,
+    "target": 849.56186865,
+    "quantity": 0.004223896324781832,
+    "margin": 0.35529319353123967,
     "entry_fee": 0.0,
-    "entry_time": 1796440020000,
+    "entry_time": 1796440440000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 10.0,
     "strategy_version": 1,
-    "analysis": "price -1.303% over the last 5m"
+    "analysis": "price +0.899% over the last 5m"
   },
   "history": [
     {
@@ -9656,7 +9656,41 @@
       "entry_time": 1796439720000,
       "exit_time": 1796439960000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 828.1657100000001,
+      "exit": 836.86559078355,
+      "quantity": 0.0043780083209528,
+      "margin": 0.36257163695077843,
+      "leverage": 10.0,
+      "gross_pnl": -0.03808815046167895,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.03808815046167895,
+      "reason": "STOP LOSS",
+      "entry_time": 1796440020000,
+      "exit_time": 1796440260000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 836.968275,
+      "exit": 844.915288771125,
+      "quantity": 0.003876891110228754,
+      "margin": 0.32448348648909947,
+      "leverage": 10.0,
+      "gross_pnl": 0.03080970704214022,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.03080970704214022,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796440320000,
+      "exit_time": 1796440380000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796440140000
+  "processed_until": 1796440440000
 }
