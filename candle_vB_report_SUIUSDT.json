@@ -1,13 +1,28 @@
 {
-  "balance": 0.001948843264272719,
-  "equity": 0.001948843264272719,
+  "balance": 0.0018903779663445373,
+  "equity": 0.0012514288822099823,
   "closed_trades": 143,
   "wins": 92,
   "losses": 51,
   "win_rate_pct": 64.33566433566433,
   "net_realized_pnl": -9.998051156735729,
   "profit_factor": 0.5604140751054462,
-  "open_position": null,
+  "open_position": {
+    "symbol": "SUIUSDT",
+    "side": "SHORT",
+    "entry": 0.5448274500000001,
+    "stop": 0.5502757245000001,
+    "target": 0.5415584853000001,
+    "quantity": 0.1788495847880571,
+    "margin": 0.001948843264272719,
+    "entry_fee": 5.8465297928181566e-05,
+    "entry_time": 1796439360000,
+    "fee_rate": 0.0006,
+    "slippage_rate": 0.0005,
+    "leverage": 50.0,
+    "strategy_version": 1,
+    "analysis": "5 consecutive green 1m candles"
+  },
   "warnings": [],
   "paper_only": true,
   "source": "bitget",
@@ -20,5 +35,5 @@
   "start_balance": 10.0,
   "fee_per_side": 0.0006,
   "slippage_per_side": 0.0005,
-  "last_close": 0.5439
+  "last_close": 0.5484
 }
