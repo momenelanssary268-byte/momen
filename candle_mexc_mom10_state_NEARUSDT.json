@@ -1,21 +1,21 @@
 {
-  "balance": 0.0673000982123313,
+  "balance": 0.0659624752785624,
   "symbol": "NEARUSDT",
   "position": {
     "symbol": "NEARUSDT",
-    "side": "LONG",
-    "entry": 2.8134059999999996,
-    "stop": 2.7852719399999994,
-    "target": 2.84154006,
-    "quantity": 0.23921217987141316,
-    "margin": 0.0673000982123313,
+    "side": "SHORT",
+    "entry": 2.7646170000000003,
+    "stop": 2.7922631700000005,
+    "target": 2.73697083,
+    "quantity": 0.23859534712606628,
+    "margin": 0.0659624752785624,
     "entry_fee": 0.0,
-    "entry_time": 1796463840000,
+    "entry_time": 1796466540000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 10.0,
     "strategy_version": 1,
-    "analysis": "price +0.861% over the last 5m"
+    "analysis": "price -0.896% over the last 5m"
   },
   "history": [
     {
@@ -6902,7 +6902,41 @@
       "entry_time": 1796462460000,
       "exit_time": 1796463780000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 2.8134059999999996,
+      "exit": 2.7838793040299996,
+      "quantity": 0.23921217987141316,
+      "margin": 0.0673000982123313,
+      "leverage": 10.0,
+      "gross_pnl": -0.007063145307384174,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.007063145307384174,
+      "reason": "STOP LOSS",
+      "entry_time": 1796463840000,
+      "exit_time": 1796466300000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "SHORT",
+      "entry": 2.7856065,
+      "exit": 2.7591293102175,
+      "quantity": 0.21624358251945175,
+      "margin": 0.06023695290494712,
+      "leverage": 10.0,
+      "gross_pnl": 0.005725522373615276,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.005725522373615276,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796466360000,
+      "exit_time": 1796466480000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796466240000
+  "processed_until": 1796466540000
 }
