@@ -1,21 +1,21 @@
 {
-  "balance": 6.935483705327301e-31,
+  "balance": 6.4199986859854235e-31,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "LONG",
-    "entry": 817.32846,
-    "stop": 813.2418177,
-    "target": 819.37178115,
-    "quantity": 1.6971105362774966e-32,
-    "margin": 6.935483705327301e-31,
+    "side": "SHORT",
+    "entry": 805.467065,
+    "stop": 809.494400325,
+    "target": 803.4533973375001,
+    "quantity": 1.5941058213188203e-32,
+    "margin": 6.4199986859854235e-31,
     "entry_fee": 0.0,
-    "entry_time": 1796470560000,
+    "entry_time": 1796470980000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price +0.444% over the last 5m"
+    "analysis": "price -1.399% over the last 5m"
   },
   "history": [
     {
@@ -45849,7 +45849,41 @@
       "entry_time": 1796470440000,
       "exit_time": 1796470500000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 817.32846,
+      "exit": 812.83519679115,
+      "quantity": 1.6971105362774966e-32,
+      "margin": 6.935483705327301e-31,
+      "leverage": 20.0,
+      "gross_pnl": -7.625564334007289e-32,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -7.625564334007289e-32,
+      "reason": "STOP LOSS",
+      "entry_time": 1796470560000,
+      "exit_time": 1796470800000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 812.6834550000001,
+      "exit": 811.0570722356814,
+      "quantity": 1.5191467806925074e-32,
+      "margin": 6.172927271926572e-31,
+      "leverage": 20.0,
+      "gross_pnl": 2.470714140588521e-32,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 2.470714140588521e-32,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796470860000,
+      "exit_time": 1796470920000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796470740000
+  "processed_until": 1796471040000
 }
