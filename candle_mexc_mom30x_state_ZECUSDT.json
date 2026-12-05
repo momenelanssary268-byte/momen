@@ -1,22 +1,7 @@
 {
-  "balance": 2.0196357236857102e-25,
+  "balance": 1.8783177930243413e-25,
   "symbol": "ZECUSDT",
-  "position": {
-    "symbol": "ZECUSDT",
-    "side": "SHORT",
-    "entry": 754.1027600000001,
-    "stop": 759.1301117333335,
-    "target": 749.0754082666667,
-    "quantity": 8.034590897210255e-27,
-    "margin": 2.0196357236857102e-25,
-    "entry_fee": 0.0,
-    "entry_time": 1796488020000,
-    "fee_rate": 0.0,
-    "slippage_rate": 0.0005,
-    "leverage": 30.0,
-    "strategy_version": 1,
-    "analysis": "price -0.596% over the last 5m"
-  },
+  "position": null,
   "history": [
     {
       "symbol": "ZECUSDT",
@@ -22372,7 +22357,41 @@
       "entry_time": 1796487600000,
       "exit_time": 1796487960000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 754.1027600000001,
+      "exit": 759.5096767892001,
+      "quantity": 8.034590897210255e-27,
+      "margin": 2.0196357236857102e-25,
+      "leverage": 30.0,
+      "gross_pnl": -4.344236441647925e-26,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -4.344236441647925e-26,
+      "reason": "STOP LOSS",
+      "entry_time": 1796488020000,
+      "exit_time": 1796488740000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 761.570595,
+      "exit": 766.2644084338501,
+      "quantity": 6.244511368723148e-27,
+      "margin": 1.5852120795209177e-25,
+      "leverage": 30.0,
+      "gross_pnl": 2.9310571350342363e-26,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 2.9310571350342363e-26,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796488800000,
+      "exit_time": 1796488800000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796488500000
+  "processed_until": 1796488800000
 }
