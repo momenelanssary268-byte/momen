@@ -41,6 +41,7 @@ STATE_PATH = os.path.join(ROOT, "bollinger4d_state.json")
 TRADES_PATH = os.path.join(ROOT, "bollinger4d_trades.csv")
 SIGNALS_PATH = os.path.join(ROOT, "bollinger4d_signals.csv")
 REPORT_PATH = os.path.join(ROOT, "bollinger4d_report.md")
+EVENTS_PATH = os.path.join(ROOT, "bollinger4d_events.json")
 
 LINE = "bollinger4d"
 START_EQUITY = 20.0
@@ -463,6 +464,28 @@ def write_report(state, events, data, day, note=""):
         fh.write("\n".join(L))
 
 
+def write_events(state, events, day):
+    """Small machine-readable digest of this run, for the daily notification."""
+    st = stats(state)
+    payload = {
+        "line": LINE,
+        "bar": day.isoformat(),
+        "run_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "closed": events.get("closed", []),
+        "opened": [
+            {"coin": o["coin"], "price": o["close"], "z": round(o["z"], 2), "source": o["source"]}
+            for o in events.get("opened", [])
+        ],
+        "signals": len(events.get("signals", [])),
+        "open_now": [{"coin": p["coin"], "entry_date": p["entry_date"],
+                      "entry_price": p["entry_price"], "z": p.get("z", 0)} for p in state["open"]],
+        "totals": st,
+    }
+    with open(EVENTS_PATH, "w", encoding="utf-8") as fh:
+        json.dump(payload, fh, indent=1)
+        fh.write("\n")
+
+
 # ------------------------------------------------------------------------------ main
 def prepare():
     coins, mexc_set, _bitget_set = universe()
@@ -501,6 +524,7 @@ def run_once():
     if not todo:
         print(f"nothing new: last_bar={state['last_bar']} latest={latest}")
         write_report(state, events, data, latest)
+        write_events(state, events, latest)
         save_state(state)
         return state, events, data, latest
     for day in todo:
@@ -510,6 +534,7 @@ def run_once():
         print(f"{day}: signals={len(ev['signals'])} opened={len(ev['opened'])} closed={len(ev['closed'])}")
     save_state(state)
     write_report(state, events, data, todo[-1])
+    write_events(state, events, todo[-1])
     print(json.dumps(stats(state), indent=1))
     return state, events, data, todo[-1]
 
