@@ -1,0 +1,54 @@
+name: 4-sigma Bollinger paper line (daily)
+
+# Separate paper line. Does not touch any other line in this repo.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 0 * * *" # 00:07 UTC = 02:07 Cairo, just after the daily close
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bollinger4d
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Download project
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run one daily step (paper only)
+        run: python bollinger4d.py
+      - name: Show the report
+        if: always()
+        run: cat bollinger4d_report.md || true
+      - name: Commit state
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bollinger4d_state.json bollinger4d_report.md
+          for f in bollinger4d_trades.csv bollinger4d_signals.csv; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if git diff --cached --quiet; then echo "no state change"; exit 0; fi
+          git commit -q -m "4-sigma Bollinger paper line: daily update"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git rebase -q -X theirs origin/main >/dev/null 2>&1 || git rebase --abort >/dev/null 2>&1 || true
+            if git push -q origin HEAD:main; then echo "pushed"; exit 0; fi
+            sleep 5
+          done
+          echo "push failed after retries"
+          exit 1
