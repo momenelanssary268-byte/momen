@@ -1,21 +1,21 @@
 {
-  "balance": 1.6472129548017349e-38,
+  "balance": 1.5247093134908793e-38,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "LONG",
-    "entry": 830.415,
-    "stop": 826.262925,
-    "target": 832.4910375,
-    "quantity": 3.9672042407753595e-40,
-    "margin": 1.6472129548017349e-38,
+    "side": "SHORT",
+    "entry": 827.935825,
+    "stop": 832.0755041250001,
+    "target": 825.8659854375001,
+    "quantity": 3.683158204902848e-40,
+    "margin": 1.5247093134908793e-38,
     "entry_fee": 0.0,
-    "entry_time": 1796578020000,
+    "entry_time": 1796578320000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price +0.343% over the last 5m"
+    "analysis": "price -0.199% over the last 5m"
   },
   "history": [
     {
@@ -57885,7 +57885,41 @@
       "entry_time": 1796577840000,
       "exit_time": 1796577960000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 830.415,
+      "exit": 832.07479198125,
+      "quantity": 3.9672042407753595e-40,
+      "margin": 1.6472129548017349e-38,
+      "leverage": 20.0,
+      "gross_pnl": 6.584733786819973e-40,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 6.584733786819973e-40,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796578020000,
+      "exit_time": 1796578140000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 833.0763299999999,
+      "exit": 828.496492875825,
+      "quantity": 4.112613048722522e-40,
+      "margin": 1.7130602926699345e-38,
+      "leverage": 20.0,
+      "gross_pnl": -1.883509791790553e-39,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -1.883509791790553e-39,
+      "reason": "STOP LOSS",
+      "entry_time": 1796578200000,
+      "exit_time": 1796578260000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796578020000
+  "processed_until": 1796578320000
 }
