@@ -1,21 +1,21 @@
 {
-  "balance": 0.013888034177535176,
+  "balance": 0.013609238870158354,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "SHORT",
-    "entry": 809.6549699999999,
-    "stop": 817.7515196999999,
-    "target": 801.5584203,
-    "quantity": 0.0001715302776136257,
-    "margin": 0.013888034177535176,
+    "side": "LONG",
+    "entry": 823.121355,
+    "stop": 814.89014145,
+    "target": 831.35256855,
+    "quantity": 0.00016533696747739407,
+    "margin": 0.013609238870158354,
     "entry_fee": 0.0,
-    "entry_time": 1796526060000,
+    "entry_time": 1796526600000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 10.0,
     "strategy_version": 1,
-    "analysis": "price -0.331% over the last 5m"
+    "analysis": "price +1.141% over the last 5m"
   },
   "history": [
     {
@@ -12257,7 +12257,41 @@
       "entry_time": 1796524260000,
       "exit_time": 1796526000000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 809.6549699999999,
+      "exit": 818.1603954598498,
+      "quantity": 0.0001715302776136257,
+      "margin": 0.013888034177535176,
+      "leverage": 10.0,
+      "gross_pnl": -0.001458937990350054,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -0.001458937990350054,
+      "reason": "STOP LOSS",
+      "entry_time": 1796526060000,
+      "exit_time": 1796526420000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 817.358475,
+      "exit": 825.119293720125,
+      "quantity": 0.00015206419909189934,
+      "margin": 0.012429096187185122,
+      "leverage": 10.0,
+      "gross_pnl": 0.001180142682973232,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 0.001180142682973232,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796526480000,
+      "exit_time": 1796526540000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796526360000
+  "processed_until": 1796526660000
 }
