@@ -32,14 +32,17 @@ jobs:
         run: python bollinger4d.py
       - name: Show the report
         if: always()
-        run: cat bollinger4d_report.md || true
+        run: |
+          cat bollinger4d_report.md || true
+          echo '--- events ---'
+          cat bollinger4d_events.json || true
       - name: Commit state
         run: |
           set -e
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add bollinger4d_state.json bollinger4d_report.md
-          for f in bollinger4d_trades.csv bollinger4d_signals.csv; do
+          for f in bollinger4d_trades.csv bollinger4d_signals.csv bollinger4d_events.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           if git diff --cached --quiet; then echo "no state change"; exit 0; fi
