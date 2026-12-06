@@ -1,21 +1,21 @@
 {
-  "balance": 9.075952610365184e-13,
+  "balance": 9.66452854556525e-13,
   "symbol": "BTCUSDT",
   "position": {
     "symbol": "BTCUSDT",
-    "side": "LONG",
-    "entry": 43336.857599999996,
-    "stop": 42903.489023999995,
-    "target": 43466.868172799994,
-    "quantity": 1.0795259155608702e-15,
-    "margin": 9.35665217563421e-13,
-    "entry_fee": 2.8069956526902626e-14,
-    "entry_time": 1796521860000,
+    "side": "SHORT",
+    "entry": 43508.235,
+    "stop": 43943.31735,
+    "target": 43377.710295,
+    "quantity": 1.1450052490377344e-15,
+    "margin": 9.963431490273454e-13,
+    "entry_fee": 2.9890294470820363e-14,
+    "entry_time": 1796522340000,
     "fee_rate": 0.0006,
     "slippage_rate": 0.0005,
     "leverage": 50.0,
     "strategy_version": 1,
-    "analysis": "5 consecutive red 1m candles"
+    "analysis": "5 consecutive green 1m candles"
   },
   "history": [
     {
@@ -3774,7 +3774,24 @@
       "entry_time": 1796518560000,
       "exit_time": 1796518680000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "LONG",
+      "entry": 43336.857599999996,
+      "exit": 43445.1347387136,
+      "quantity": 1.0795259155608702e-15,
+      "margin": 9.35665217563421e-13,
+      "leverage": 50.0,
+      "gross_pnl": 1.1688797730411226e-13,
+      "entry_fee": 2.8069956526902626e-14,
+      "exit_fee": 2.8140089313285093e-14,
+      "net_pnl": 6.067793146392455e-14,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796521860000,
+      "exit_time": 1796522220000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796522100000
+  "processed_until": 1796522400000
 }
