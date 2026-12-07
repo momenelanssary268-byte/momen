@@ -1,21 +1,21 @@
 {
-  "balance": 3.6339491286434553e-40,
+  "balance": 3.363853138737628e-40,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "LONG",
-    "entry": 818.999295,
-    "stop": 814.904298525,
-    "target": 821.0467932375,
-    "quantity": 8.874120285154716e-42,
-    "margin": 3.6339491286434553e-40,
+    "side": "SHORT",
+    "entry": 810.87436,
+    "stop": 814.9287318,
+    "target": 808.8471741000001,
+    "quantity": 8.296854123584887e-42,
+    "margin": 3.363853138737628e-40,
     "entry_fee": 0.0,
-    "entry_time": 1796610120000,
+    "entry_time": 1796610360000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price +0.986% over the last 5m"
+    "analysis": "price -0.527% over the last 5m"
   },
   "history": [
     {
@@ -60350,7 +60350,41 @@
       "entry_time": 1796610000000,
       "exit_time": 1796610060000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 818.999295,
+      "exit": 814.4968463757375,
+      "quantity": 8.874120285154716e-42,
+      "margin": 3.6339491286434553e-40,
+      "leverage": 20.0,
+      "gross_pnl": -3.9955270669434407e-41,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -3.9955270669434407e-41,
+      "reason": "STOP LOSS",
+      "entry_time": 1796610120000,
+      "exit_time": 1796610240000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 813.083255,
+      "exit": 811.4560721359312,
+      "quantity": 7.955880045639635e-42,
+      "margin": 3.234396421949111e-40,
+      "leverage": 20.0,
+      "gross_pnl": 1.2945671678851715e-41,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 1.2945671678851715e-41,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796610300000,
+      "exit_time": 1796610300000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796610120000
+  "processed_until": 1796610420000
 }
