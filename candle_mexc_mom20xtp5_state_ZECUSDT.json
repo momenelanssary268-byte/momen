@@ -1,22 +1,7 @@
 {
-  "balance": 7.405051234867324e-42,
+  "balance": 6.100309345737462e-42,
   "symbol": "ZECUSDT",
-  "position": {
-    "symbol": "ZECUSDT",
-    "side": "LONG",
-    "entry": 806.4029999999999,
-    "stop": 802.3709849999999,
-    "target": 808.4190074999999,
-    "quantity": 1.83656341428971e-43,
-    "margin": 7.405051234867324e-42,
-    "entry_fee": 0.0,
-    "entry_time": 1796643600000,
-    "fee_rate": 0.0,
-    "slippage_rate": 0.0005,
-    "leverage": 20.0,
-    "strategy_version": 1,
-    "analysis": "price +0.442% over the last 5m"
-  },
+  "position": null,
   "history": [
     {
       "symbol": "ZECUSDT",
@@ -62713,7 +62698,58 @@
       "entry_time": 1796643060000,
       "exit_time": 1796643540000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 806.4029999999999,
+      "exit": 801.9697995074999,
+      "quantity": 1.83656341428971e-43,
+      "margin": 7.405051234867324e-42,
+      "leverage": 20.0,
+      "gross_pnl": -8.141853832736557e-43,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -8.141853832736557e-43,
+      "reason": "STOP LOSS",
+      "entry_time": 1796643600000,
+      "exit_time": 1796643960000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 796.34163,
+      "exit": 794.7479513129624,
+      "quantity": 1.6552860238120836e-43,
+      "margin": 6.590865851593668e-42,
+      "leverage": 20.0,
+      "gross_pnl": 2.6379940571005232e-43,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 2.6379940571005232e-43,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796644020000,
+      "exit_time": 1796644020000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 794.3326350000001,
+      "exit": 798.7034503240875,
+      "quantity": 1.7258928955635113e-43,
+      "margin": 6.85466525730372e-42,
+      "leverage": 20.0,
+      "gross_pnl": -7.543559115662574e-43,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -7.543559115662574e-43,
+      "reason": "STOP LOSS",
+      "entry_time": 1796644080000,
+      "exit_time": 1796644080000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796643780000
+  "processed_until": 1796644080000
 }
