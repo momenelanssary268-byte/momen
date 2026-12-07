@@ -1,7 +1,22 @@
 {
-  "balance": 3.1793550451774547e-26,
+  "balance": 2.0517370931678384e-26,
   "symbol": "NEARUSDT",
-  "position": null,
+  "position": {
+    "symbol": "NEARUSDT",
+    "side": "LONG",
+    "entry": 2.7965975999999997,
+    "stop": 2.7826146119999997,
+    "target": 2.8049873927999998,
+    "quantity": 3.7817254787647544e-25,
+    "margin": 2.1151928795544726e-26,
+    "entry_fee": 6.345578638663417e-28,
+    "entry_time": 1796669520000,
+    "fee_rate": 0.0006,
+    "slippage_rate": 0.0005,
+    "leverage": 50.0,
+    "strategy_version": 1,
+    "analysis": "5 consecutive red 1m candles"
+  },
   "history": [
     {
       "symbol": "NEARUSDT",
@@ -8910,7 +8925,24 @@
       "entry_time": 1796667600000,
       "exit_time": 1796667960000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "entry": 2.80910385,
+      "exit": 2.793660801584625,
+      "quantity": 5.659020126965855e-25,
+      "margin": 3.1793550451774547e-26,
+      "leverage": 50.0,
+      "gross_pnl": -8.739252180431606e-27,
+      "entry_fee": 9.538065135532363e-28,
+      "exit_fee": 9.485629622449774e-28,
+      "net_pnl": -1.064162165622982e-26,
+      "reason": "STOP LOSS",
+      "entry_time": 1796669460000,
+      "exit_time": 1796669460000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796669340000
+  "processed_until": 1796669640000
 }
