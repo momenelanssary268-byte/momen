@@ -5,7 +5,7 @@ Separate paper line. Long only, no leverage, no stop. $20 account, 4 slots of $5
 - **Entry:** on a completed daily close, buy when `close < mean20 - 4*sd20`, where mean and sd are taken over the 20 closes ending the *previous* day.
 - **Exit:** at the close of the first day whose close > that same mean20, or at day 10, whichever comes first.
 - **Universe:** USDT perpetuals listed on both MEXC and Bitget (506 coins had enough daily history at the last run). MEXC prices, Bitget where MEXC has no contract.
-- **Last completed bar processed:** 2026-12-06
+- **Last completed bar processed:** 2026-12-07
 - **Started:** 2026-12-06T19:18:02Z
 
 ## Bottom line
@@ -14,7 +14,13 @@ Separate paper line. Long only, no leverage, no stop. $20 account, 4 slots of $5
 - Closed trades: 0 (0W / 0L, win rate 0.0%)
 - Average per trade: +0.00% · median +0.00%
 - Max drawdown so far: $0.00
-- Open now: 0/4 slots
+- Open now: 1/4 slots
+
+## Open positions
+
+| coin | entered | entry price | z at entry | source |
+|---|---|---|---|---|
+| FF | 2026-12-07 | 0.04853 | -4.46 | mexc |
 
 ## Closed trades (newest last)
 
@@ -22,9 +28,9 @@ _No closed trades yet._
 
 ## This run
 
-- Bar: 2026-12-06
-- Signals seen: 0
-- Opened: none
+- Bar: 2026-12-07
+- Signals seen: 1
+- Opened FF at 0.04853 (z -4.46)
 - Closed: none
 
 _Paper only. No orders are sent anywhere; prices are public exchange data._
