@@ -1,21 +1,21 @@
 {
-  "balance": 4.0861156833090114e-44,
+  "balance": 3.752684704943074e-44,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "SHORT",
-    "entry": 741.5890200000001,
-    "stop": 745.2969651000001,
-    "target": 739.7350474500001,
-    "quantity": 1.1019892617366452e-45,
-    "margin": 4.0861156833090114e-44,
+    "side": "LONG",
+    "entry": 746.8932599999999,
+    "stop": 743.1587936999999,
+    "target": 748.7604931499999,
+    "quantity": 1.0048784494167412e-45,
+    "margin": 3.752684704943074e-44,
     "entry_fee": 0.0,
-    "entry_time": 1796688180000,
+    "entry_time": 1796688600000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price -0.108% over the last 5m"
+    "analysis": "price +0.620% over the last 5m"
   },
   "history": [
     {
@@ -66130,7 +66130,41 @@
       "entry_time": 1796688060000,
       "exit_time": 1796688120000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 741.5890200000001,
+      "exit": 745.66961358255,
+      "quantity": 1.1019892617366452e-45,
+      "margin": 4.0861156833090114e-44,
+      "leverage": 20.0,
+      "gross_pnl": -4.496770309481467e-45,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -4.496770309481467e-45,
+      "reason": "STOP LOSS",
+      "entry_time": 1796688180000,
+      "exit_time": 1796688420000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 745.4825549999999,
+      "exit": 746.9725882568061,
+      "quantity": 9.755932256150154e-46,
+      "margin": 3.636438652360865e-44,
+      "leverage": 20.0,
+      "gross_pnl": 1.453666351281221e-45,
+      "entry_fee": 1.4545754609443461e-46,
+      "exit_fee": 1.4574827936469088e-46,
+      "net_pnl": 1.1624605258220954e-45,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796688480000,
+      "exit_time": 1796688540000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796688300000
+  "processed_until": 1796688600000
 }
