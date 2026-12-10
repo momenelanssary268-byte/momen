@@ -1,21 +1,21 @@
 {
-  "balance": 7.527445858460659e-32,
+  "balance": 9.148218540945277e-32,
   "symbol": "PEPEUSDT",
   "position": {
     "symbol": "PEPEUSDT",
-    "side": "SHORT",
-    "entry": 3.6043969e-06,
-    "stop": 3.640440869e-06,
-    "target": 3.5827705186e-06,
-    "quantity": 1.0764981878564173e-24,
-    "margin": 7.760253462330576e-32,
-    "entry_fee": 2.3280760386991728e-33,
-    "entry_time": 1796878200000,
+    "side": "LONG",
+    "entry": 3.5823902999999998e-06,
+    "stop": 3.5465663969999996e-06,
+    "target": 3.6038846417999998e-06,
+    "quantity": 1.3163212750708838e-24,
+    "margin": 9.431153134995131e-32,
+    "entry_fee": 2.8293459404985392e-33,
+    "entry_time": 1796880840000,
     "fee_rate": 0.0006,
     "slippage_rate": 0.0005,
     "leverage": 50.0,
     "strategy_version": 1,
-    "analysis": "5 consecutive green 1m candles"
+    "analysis": "5 consecutive red 1m candles"
   },
   "history": [
     {
@@ -5899,7 +5899,24 @@
       "entry_time": 1796867340000,
       "exit_time": 1796868420000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "side": "SHORT",
+      "entry": 3.6043969e-06,
+      "exit": 3.5845619038592996e-06,
+      "quantity": 1.0764981878564173e-24,
+      "margin": 7.760253462330576e-32,
+      "leverage": 50.0,
+      "gross_pnl": 2.1352337401602936e-32,
+      "entry_fee": 2.3280760386991728e-33,
+      "exit_fee": 2.315264636258211e-33,
+      "net_pnl": 1.6708996726645552e-32,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796878200000,
+      "exit_time": 1796880660000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796880540000
+  "processed_until": 1796880840000
 }
