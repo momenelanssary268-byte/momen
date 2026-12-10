@@ -1,21 +1,21 @@
 {
-  "balance": 7.761988349752751e-51,
+  "balance": 7.18507275386865e-51,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "LONG",
-    "entry": 808.86423,
-    "stop": 804.81990885,
-    "target": 810.8863905750001,
-    "quantity": 1.9192314511800702e-52,
-    "margin": 7.761988349752751e-51,
+    "side": "SHORT",
+    "entry": 803.15822,
+    "stop": 807.1740111,
+    "target": 801.1503244500001,
+    "quantity": 1.7892048104466013e-52,
+    "margin": 7.18507275386865e-51,
     "entry_fee": 0.0,
-    "entry_time": 1796876100000,
+    "entry_time": 1796876820000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price +0.604% over the last 5m"
+    "analysis": "price -0.655% over the last 5m"
   },
   "history": [
     {
@@ -75905,7 +75905,41 @@
       "entry_time": 1796875980000,
       "exit_time": 1796876040000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 808.86423,
+      "exit": 804.4174988955751,
+      "quantity": 1.9192314511800702e-52,
+      "margin": 7.761988349752751e-51,
+      "leverage": 20.0,
+      "gross_pnl": -8.534306190552928e-52,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -8.534306190552928e-52,
+      "reason": "STOP LOSS",
+      "entry_time": 1796876100000,
+      "exit_time": 1796876700000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 802.87836,
+      "exit": 801.2715996820499,
+      "quantity": 1.7209475494388606e-52,
+      "margin": 6.908557730697458e-51,
+      "leverage": 20.0,
+      "gross_pnl": 2.765150231711911e-52,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 2.765150231711911e-52,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796876760000,
+      "exit_time": 1796876760000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796876640000
+  "processed_until": 1796876940000
 }
