@@ -1,22 +1,7 @@
 {
-  "balance": 2.1013050269165316e-21,
+  "balance": 1.714087186058067e-21,
   "symbol": "PEPEUSDT",
-  "position": {
-    "symbol": "PEPEUSDT",
-    "side": "LONG",
-    "entry": 3.6316149e-06,
-    "stop": 3.6243516702e-06,
-    "target": 3.6425097447e-06,
-    "quantity": 2.922295436967613e-14,
-    "margin": 2.1225303302187186e-21,
-    "entry_fee": 2.1225303302187186e-23,
-    "entry_time": 1796931600000,
-    "fee_rate": 0.0002,
-    "slippage_rate": 0.0005,
-    "leverage": 50.0,
-    "strategy_version": 1,
-    "analysis": "5 consecutive red 1m candles"
-  },
+  "position": null,
   "history": [
     {
       "symbol": "PEPEUSDT",
@@ -13787,7 +13772,58 @@
       "entry_time": 1796928240000,
       "exit_time": 1796929380000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "side": "LONG",
+      "entry": 3.6316149e-06,
+      "exit": 3.64068848982765e-06,
+      "quantity": 2.922295436967613e-14,
+      "margin": 2.1225303302187186e-21,
+      "leverage": 50.0,
+      "gross_pnl": 2.6515710150257766e-22,
+      "entry_fee": 2.1225303302187186e-23,
+      "exit_fee": 2.1278334722487703e-23,
+      "net_pnl": 2.2265346347790274e-22,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796931600000,
+      "exit_time": 1796931960000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "side": "SHORT",
+      "entry": 3.6407787e-06,
+      "exit": 3.6498842875287e-06,
+      "quantity": 3.2207173065704616e-14,
+      "margin": 2.3451837936966216e-21,
+      "leverage": 50.0,
+      "gross_pnl": -2.9326523340175755e-22,
+      "entry_fee": 2.3451837936966218e-23,
+      "exit_fee": 2.3510490983646565e-23,
+      "net_pnl": -3.4022756232237033e-22,
+      "reason": "STOP LOSS",
+      "entry_time": 1796932020000,
+      "exit_time": 1796932080000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "side": "SHORT",
+      "entry": 3.64347735e-06,
+      "exit": 3.6525896868523502e-06,
+      "quantity": 2.751432270292899e-14,
+      "margin": 2.0049562313742512e-21,
+      "leverage": 50.0,
+      "gross_pnl": -2.5071977673335285e-22,
+      "entry_fee": 2.0049562313742514e-23,
+      "exit_fee": 2.0099706269089182e-23,
+      "net_pnl": -2.9086904531618456e-22,
+      "reason": "STOP LOSS",
+      "entry_time": 1796932140000,
+      "exit_time": 1796932200000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796931900000
+  "processed_until": 1796932200000
 }
