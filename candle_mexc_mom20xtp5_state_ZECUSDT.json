@@ -1,21 +1,21 @@
 {
-  "balance": 4.215415173534065e-53,
+  "balance": 3.901475295315774e-53,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "SHORT",
-    "entry": 713.7529450000001,
-    "stop": 717.3217097250001,
-    "target": 711.9685626375001,
-    "quantity": 1.1811972764705201e-54,
-    "margin": 4.215415173534065e-53,
+    "side": "LONG",
+    "entry": 719.1694049999999,
+    "stop": 715.5735579749999,
+    "target": 720.9673285124999,
+    "quantity": 1.0849947921006941e-54,
+    "margin": 3.901475295315774e-53,
     "entry_fee": 0.0,
-    "entry_time": 1796980320000,
+    "entry_time": 1796980800000,
     "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price -0.456% over the last 5m"
+    "analysis": "price +0.571% over the last 5m"
   },
   "history": [
     {
@@ -80206,7 +80206,41 @@
       "entry_time": 1796979120000,
       "exit_time": 1796980260000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 713.7529450000001,
+      "exit": 717.6803705798626,
+      "quantity": 1.1811972764705201e-54,
+      "margin": 4.215415173534065e-53,
+      "leverage": 20.0,
+      "gross_pnl": -4.639064398474273e-54,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": -4.639064398474273e-54,
+      "reason": "STOP LOSS",
+      "entry_time": 1796980320000,
+      "exit_time": 1796980620000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 717.868755,
+      "exit": 719.3035951740563,
+      "quantity": 1.045179556167377e-54,
+      "margin": 3.751508733686638e-53,
+      "leverage": 20.0,
+      "gross_pnl": 1.4996656162913647e-54,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 1.4996656162913647e-54,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1796980680000,
+      "exit_time": 1796980740000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1796980560000
+  "processed_until": 1796980860000
 }
