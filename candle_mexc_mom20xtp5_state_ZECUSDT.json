@@ -1,21 +1,21 @@
 {
-  "balance": 1.332703735028415e-55,
+  "balance": 1.2213042007017398e-55,
   "symbol": "ZECUSDT",
   "position": {
     "symbol": "ZECUSDT",
-    "side": "LONG",
-    "entry": 747.87375,
-    "stop": 744.1343812499999,
-    "target": 749.743434375,
-    "quantity": 3.5927222898110095e-57,
-    "margin": 1.3434513457947732e-55,
-    "entry_fee": 1.0747610766358186e-57,
-    "entry_time": 1797075300000,
-    "fee_rate": 0.0004,
+    "side": "SHORT",
+    "entry": 741.4590850000001,
+    "stop": 745.166380425,
+    "target": 739.6054372875001,
+    "quantity": 3.2943266200635726e-57,
+    "margin": 1.2213042007017398e-55,
+    "entry_fee": 0.0,
+    "entry_time": 1797078480000,
+    "fee_rate": 0.0,
     "slippage_rate": 0.0005,
     "leverage": 20.0,
     "strategy_version": 1,
-    "analysis": "price +0.271% over the last 5m"
+    "analysis": "price -0.417% over the last 5m"
   },
   "history": [
     {
@@ -83453,7 +83453,41 @@
       "entry_time": 1797071340000,
       "exit_time": 1797075240000,
       "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "LONG",
+      "entry": 747.87375,
+      "exit": 743.762314059375,
+      "quantity": 3.5927222898110095e-57,
+      "margin": 1.3434513457947732e-55,
+      "leverage": 20.0,
+      "gross_pnl": -1.4771247547013636e-56,
+      "entry_fee": 1.0747610766358186e-57,
+      "exit_fee": 1.0688525776170132e-57,
+      "net_pnl": -1.6914861201266469e-56,
+      "reason": "STOP LOSS",
+      "entry_time": 1797075300000,
+      "exit_time": 1797078300000,
+      "accounting_version": 1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "side": "SHORT",
+      "entry": 743.797915,
+      "exit": 742.3093894226062,
+      "quantity": 3.15758544115335e-57,
+      "margin": 1.1743027337821084e-55,
+      "leverage": 20.0,
+      "gross_pnl": 4.7001466919631407e-57,
+      "entry_fee": 0.0,
+      "exit_fee": 0.0,
+      "net_pnl": 4.7001466919631407e-57,
+      "reason": "TAKE PROFIT",
+      "entry_time": 1797078360000,
+      "exit_time": 1797078420000,
+      "accounting_version": 1
     }
   ],
-  "processed_until": 1797078240000
+  "processed_until": 1797078540000
 }
